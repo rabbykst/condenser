@@ -124,13 +124,7 @@ const SidePanel = ({
                 onClick: toggleNightmode,
             },
         ],
-        exchanges: [
-            {
-                value: 'poloniex',
-                label: 'Poloniex',
-                link: 'https://poloniex.com/exchange#trx_wemdi',
-            },
-        ],
+        exchanges: [],
         wallet: [
             {
                 label: tt('navigation.stolen_account_recovery'),
@@ -231,14 +225,16 @@ const SidePanel = ({
                 <ul className="vertical menu">
                     {sidePanelLinks.wallet.map(makeLink)}
                 </ul>
-                <ul className="vertical menu">
-                    <li>
-                        <a className="menu-section">
-                            {tt('navigation.third_party_exchanges')}
-                        </a>
-                    </li>
-                    {sidePanelLinks.exchanges.map(makeLink)}
-                </ul>
+                {sidePanelLinks.exchanges.length > 0 && (
+                    <ul className="vertical menu">
+                        <li>
+                            <a className="menu-section">
+                                {tt('navigation.third_party_exchanges')}
+                            </a>
+                        </li>
+                        {sidePanelLinks.exchanges.map(makeLink)}
+                    </ul>
+                )}
                 <ul className="vertical menu">
                     {sidePanelLinks.external.map(makeLink)}
                 </ul>

@@ -3,15 +3,12 @@ import React from 'react';
 const SidebarNewUsers = () => (
     <div className="c-sidebar__module">
         <div className="c-sidebar__header">
-            <h3 className="c-sidebar__h3">New to Steemit?</h3>
+            <h3 className="c-sidebar__h3">New to WemdiCoin?</h3>
         </div>
         <div className="c-sidebar__content">
             <ul className="c-sidebar__list">
                 <li className="c-sidebar__list-item">
-                    <a
-                        className="c-sidebar__link"
-                        href="/guide/@steemitblog/steemit-a-guide-for-newcomers"
-                    >
+                    <a className="c-sidebar__link" href="/welcome">
                         Welcome Guide
                     </a>
                 </li>

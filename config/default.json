@@ -6,7 +6,7 @@
       "childSrc": "'self' 3speak.online emb.d.tube player.twitch.tv www.youtube.com staticxx.facebook.com w.soundcloud.com player.vimeo.com",
       "defaultSrc": "'self' img.3speakcontent.online emb.d.tube www.youtube.com staticxx.facebook.com player.vimeo.com *.streamrail.com",
       "connectSrc": "'self' wemdicoin.com https://api.wemdicoin.com https://image.wemdicoin.com www.googletagmanager.com www.google-analytics.com pagead2.googlesyndication.com googleads.g.doubleclick.net api.trongrid.io",
-      "fontSrc": "'self' data: fonts.gstatic.com steemitdev.com steemit.com steemitwallet.com",
+      "fontSrc": "'self' data: fonts.gstatic.com wemdicoin.com",
       "frameAncestors": "'none'",
       "frameSrc": "'self' googleads.g.doubleclick.net https:",
       "imgSrc": "* data:",
@@ -67,7 +67,7 @@
   "gpt_enabled": null,
   "gpt_basic_slots": {
     "bottom-of-post": {
-      "path": "/21784675435/steemit_bottom-of-post",
+      "path": "/21784675435/wemdi_bottom-of-post",
       "dimensions": [
         [
           728,
@@ -80,7 +80,7 @@
       ]
     },
     "bottom-of-post-mobile": {
-      "path": "/21784675435/steemit_bottom-of-post/steemit_bottom-of-post_mobile",
+      "path": "/21784675435/wemdi_bottom-of-post/wemdi_bottom-of-post_mobile",
       "dimensions": [
         [
           220,
@@ -89,7 +89,7 @@
       ]
     },
     "left-navigation": {
-      "path": "/21784675435/steemit_left-navigation",
+      "path": "/21784675435/wemdi_left-navigation",
       "dimensions": [
         [
           120,
@@ -102,7 +102,7 @@
       ]
     },
     "left-navigation-loggedin-mobile": {
-      "path": "/21784675435/steemit_left-navigation/steemit_left-navigation_loggedin_mobile",
+      "path": "/21784675435/wemdi_left-navigation/wemdi_left-navigation_loggedin_mobile",
       "dimensions": [
         [
           120,
@@ -111,7 +111,7 @@
       ]
     },
     "left-navigation-loggedin": {
-      "path": "/21784675435/steemit_left-navigation/steemit_left-navigation_loggedin",
+      "path": "/21784675435/wemdi_left-navigation/wemdi_left-navigation_loggedin",
       "dimensions": [
         [
           120,
@@ -124,7 +124,7 @@
       ]
     },
     "left-navigation-mobile": {
-      "path": "/21784675435/steemit_left-navigation/steemit_left-navigation_mobile",
+      "path": "/21784675435/wemdi_left-navigation/wemdi_left-navigation_mobile",
       "dimensions": [
         [
           120,
@@ -133,7 +133,7 @@
       ]
     },
     "right-navigation": {
-      "path": "/21784675435/steemit_right-navigation",
+      "path": "/21784675435/wemdi_right-navigation",
       "dimensions": [
         [
           120,
@@ -146,7 +146,7 @@
       ]
     },
     "right-navigation-loggedin-mobile": {
-      "path": "/21784675435/steemit_right-navigation/steemit_right-navigation_loggedin_mobile",
+      "path": "/21784675435/wemdi_right-navigation/wemdi_right-navigation_loggedin_mobile",
       "dimensions": [
         [
           120,
@@ -155,7 +155,7 @@
       ]
     },
     "right-navigation-loggedin": {
-      "path": "/21784675435/steemit_right-navigation/steemit_right-navigation_loggedin",
+      "path": "/21784675435/wemdi_right-navigation/wemdi_right-navigation_loggedin",
       "dimensions": [
         [
           120,
@@ -168,7 +168,7 @@
       ]
     },
     "right-navigation-mobile": {
-      "path": "/21784675435/steemit_right-navigation/steemit_right-navigation_mobile",
+      "path": "/21784675435/wemdi_right-navigation/wemdi_right-navigation_mobile",
       "dimensions": [
         [
           120,
@@ -177,7 +177,7 @@
       ]
     },
     "top-navigation": {
-      "path": "/21784675435/steemit_top-navi",
+      "path": "/21784675435/wemdi_top-navi",
       "dimensions": [
         [
           728,
@@ -190,7 +190,7 @@
       ]
     },
     "top-navigation-loggedin-mobile": {
-      "path": "/21784675435/steemit_top-navi/steemit_top-navi_loggedin_mobile",
+      "path": "/21784675435/wemdi_top-navi/wemdi_top-navi_loggedin_mobile",
       "dimensions": [
         [
           220,
@@ -199,7 +199,7 @@
       ]
     },
     "top-navigation-loggedin": {
-      "path": "/21784675435/steemit_top-navi/steemit_top-navi_loggedin",
+      "path": "/21784675435/wemdi_top-navi/wemdi_top-navi_loggedin",
       "dimensions": [
         [
           728,
@@ -212,7 +212,7 @@
       ]
     },
     "top-navigation-mobile": {
-      "path": "/21784675435/steemit_top-navi/steemit_top-navi_mobile",
+      "path": "/21784675435/wemdi_top-navi/wemdi_top-navi_mobile",
       "dimensions": [
         [
           220,
@@ -224,7 +224,7 @@
   "gpt_category_slots": {},
   "gpt_bidding_slots": {
     "bottom-of-post": {
-      "path": "/21784675435/steemit_bottom-of-post/steemit_bottom-of-post_prebid",
+      "path": "/21784675435/wemdi_bottom-of-post/wemdi_bottom-of-post_prebid",
       "dimensions": [
         [
           728,
@@ -233,7 +233,7 @@
       ]
     },
     "post-page-above-comments": {
-      "path": "/21784675435/steemit_post-page-above-comments",
+      "path": "/21784675435/wemdi_post-page-above-comments",
       "dimensions": [
         [
           728,
@@ -246,7 +246,7 @@
       ]
     },
     "post-page-above-comments-loggedin-mobile": {
-      "path": "/21784675435/steemit_post-page-above-comments/steemit_post-page-above-comments_loggedin_mobile",
+      "path": "/21784675435/wemdi_post-page-above-comments/wemdi_post-page-above-comments_loggedin_mobile",
       "dimensions": [
         [
           220,
@@ -255,7 +255,7 @@
       ]
     },
     "post-page-above-comments-loggedin": {
-      "path": "/21784675435/steemit_post-page-above-comments/steemit_post-page-above-comments_loggedin",
+      "path": "/21784675435/wemdi_post-page-above-comments/wemdi_post-page-above-comments_loggedin",
       "dimensions": [
         [
           728,
@@ -268,7 +268,7 @@
       ]
     },
     "post-page-above-comments-mobile": {
-      "path": "/21784675435/steemit_post-page-above-comments/steemit_post-page-above-comments_mobile",
+      "path": "/21784675435/wemdi_post-page-above-comments/wemdi_post-page-above-comments_mobile",
       "dimensions": [
         [
           220,
@@ -277,7 +277,7 @@
       ]
     },
     "top-navigation": {
-      "path": "/21784675435/steemit_top-navi",
+      "path": "/21784675435/wemdi_top-navi",
       "dimensions": [
         [
           728,
@@ -290,7 +290,7 @@
       ]
     },
     "top-navigation-loggedin-mobile": {
-      "path": "/21784675435/steemit_top-navi/steemit_top-navi_loggedin_mobile",
+      "path": "/21784675435/wemdi_top-navi/wemdi_top-navi_loggedin_mobile",
       "dimensions": [
         [
           220,
@@ -299,7 +299,7 @@
       ]
     },
     "top-navigation-loggedin": {
-      "path": "/21784675435/steemit_top-navi/steemit_top-navi_loggedin",
+      "path": "/21784675435/wemdi_top-navi/wemdi_top-navi_loggedin",
       "dimensions": [
         [
           728,
@@ -312,7 +312,7 @@
       ]
     },
     "top-navigation-mobile": {
-      "path": "/21784675435/steemit_top-navi/steemit_top-navi_mobile",
+      "path": "/21784675435/wemdi_top-navi/wemdi_top-navi_mobile",
       "dimensions": [
         [
           220,
@@ -321,7 +321,7 @@
       ]
     },
     "left-navigation": {
-      "path": "/21784675435/steemit_left-navigation/steemit_left-navigation_prebid",
+      "path": "/21784675435/wemdi_left-navigation/wemdi_left-navigation_prebid",
       "dimensions": [
         [
           120,
@@ -339,7 +339,7 @@
     "failsafe_timeout": 3000,
     "ad_units": [
       {
-        "code": "/21784675435/steemit_top-navi",
+        "code": "/21784675435/wemdi_top-navi",
         "mediaTypes": {
           "banner": {
             "sizes": [
@@ -368,7 +368,7 @@
         ]
       },
       {
-        "code": "/21784675435/steemit_post-page-above-comments",
+        "code": "/21784675435/wemdi_post-page-above-comments",
         "mediaTypes": {
           "banner": {
             "sizes": [
@@ -397,7 +397,7 @@
         ]
       },
       {
-        "code": "/21784675435/steemit_left-navigation/steemit_left-navigation_prebid",
+        "code": "/21784675435/wemdi_left-navigation/wemdi_left-navigation_prebid",
         "mediaTypes": {
           "banner": {
             "sizes": [
@@ -452,7 +452,7 @@
     "key": "steem-market"
   },
   "steem_elastic_search_endpoint": "https://search-hive-dev-new-sbsqvjz2ct6onsxabnsde3qkgi.us-east-1.es.amazonaws.com",
-  "wallet_api_host": "https://wallet.steemitdev.com",
+  "wallet_api_host": "https://wallet.wemdicoin.com",
   "activity_tag": "",
   "adswipe_enabled": false,
   "tronads_enabled": false,

@@ -433,7 +433,7 @@ class Privacy extends React.Component {
                         <span className="c8 c12">
                             <a
                                 className="c5"
-                                href="https://www.google.com/url?q=https://github.com/steemit/conveyor%23get_user_data-username&amp;sa=D&amp;ust=1527292847102000"
+                                href="https://www.google.com/url?q=https://github.com/rabbykst/conveyor%23get_user_data-username&amp;sa=D&amp;ust=1527292847102000"
                             >
                                 here
                             </a>
