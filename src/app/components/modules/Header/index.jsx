@@ -24,7 +24,7 @@ import { startPolling } from 'app/redux/PollingSaga';
 import { actions as fetchDataSagaActions } from 'app/redux/FetchDataSaga';
 import Userpic from 'app/components/elements/Userpic';
 import { SIGNUP_URL } from 'shared/constants';
-import SteemLogo from 'app/components/elements/SteemLogo';
+import WemdiCoinLogo from 'app/components/elements/WemdiCoinLogo';
 import Announcement from 'app/components/elements/Announcement';
 import { Map } from 'immutable';
 import ReactMutationObserver from '../../utils/ReactMutationObserver';
@@ -285,7 +285,7 @@ class Header extends React.Component {
         // Since navigate isn't set, defaultNavigate will always be used.
         const nav = navigate || defaultNavigate;
 
-        const checkIfLogin = (e) => {
+        const checkIfLogin = e => {
             try {
                 if (e) {
                     e.preventDefault();
@@ -368,7 +368,7 @@ class Header extends React.Component {
                         <nav className="row Header__nav">
                             <div className="small-6 medium-4 large-4 columns Header__logotype">
                                 <Link to={logo_link}>
-                                    <SteemLogo />
+                                    <WemdiCoinLogo />
                                 </Link>
                             </div>
 

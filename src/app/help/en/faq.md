@@ -280,7 +280,7 @@ The only way to have an account created via steemit.com is to supply your email 
 <a href="#Table_of_Contents_Accounts">^</a>
 ## <span id="It_is_not_letting_me_create_an_account_with_my_phone_number__What_should_I_do">It is not letting me create an account with my phone number. What should I do?</span>
 
-Ask for help : contact@steemit.com
+Ask for help : contact@wemdicoin.com
 
 <a href="#Table_of_Contents_Accounts">^</a>
 ## <span id="What_happens_if_my_email_or_phone_number_changes">What happens if my email or phone number changes?</span>
@@ -944,7 +944,7 @@ https://steemit.com/steem-help/@mindover/don-t-plagiarize-images-here-are-13-fre
 <a href="#Table_of_Contents_Plagiarism__Spam__and_Abuse">^</a>
 ## <span id="Where_do_I_report_a_post_or_comment_that_contains_plagiarism__spam__or_abuse">Where do I report a post or comment that contains plagiarism, spam, or abuse?</span>
 
-feel free to shot us a email : contact@steemit.com
+feel free to shot us a email : contact@wemdicoin.com
 
 <a href="#Table_of_Contents_Plagiarism__Spam__and_Abuse">^</a>
 # Reputation
@@ -1251,7 +1251,7 @@ https://steem.io/SteemWhitePaper.pdf
 <a href="#Table_of_Contents_Miscellaneous">^</a>
 ## <span id="Where_can_I_ask_for_help_if_my_question_was_not_answered_here">Where can I ask for help if my question was not answered here?</span>
 
- 1. ontact us at contact@steemit.com    
+ 1. ontact us at contact@wemdicoin.com    
  2. You can also create a post on steemit.com with the tag #help, and someone in the community may be able to answer it.
 
 <a href="#Table_of_Contents_Miscellaneous">^</a>

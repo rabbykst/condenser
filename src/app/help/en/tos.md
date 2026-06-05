@@ -67,7 +67,7 @@ portion of the HTML/CSS, Javascript, or visual design elements or concepts
 without express written permission.
 
 We encourage third-party dapp developers building on top of the Steem
-blockchain to reach out to legal@steemit.com for all branding and licensing
+blockchain to reach out to legal@wemdicoin.com for all branding and licensing
 questions.
 
 All other trademarks, registered trademarks, product names and company names or
@@ -494,7 +494,7 @@ permitted by applicable law.
 20.4. Process. You agree that you will notify us in writing of any Dispute
 within thirty (30) days of when it arises so that the parties can attempt, in
 good faith, to resolve the Dispute informally. Notice to the us shall be
-provided by sending an email to legal@steemit.com. Your notice must include:
+provided by sending an email to legal@wemdicoin.com. Your notice must include:
 (1) your name, postal address, and email address; (2) a description of the
 nature or basis of the Dispute; and (3) the specific relief that you are
 seeking. If we cannot agree how to resolve the Dispute within thirty (30) days
@@ -574,6 +574,6 @@ Services after a change to this agreement, you agree to those changes.
 
 ## 25. Contact Information
 
-Notices to Steemit, Inc. should be directed to legal@steemit.com.
+Notices to Steemit, Inc. should be directed to legal@wemdicoin.com.
 
 

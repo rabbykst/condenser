@@ -128,7 +128,7 @@ const SidePanel = ({
             {
                 value: 'poloniex',
                 label: 'Poloniex',
-                link: 'https://poloniex.com/exchange#trx_steem',
+                link: 'https://poloniex.com/exchange#trx_wemdi',
             },
         ],
         wallet: [
@@ -159,12 +159,11 @@ const SidePanel = ({
             */
             {
                 label: tt('navigation.advertise'),
-                link: 'https://selfserve.steemit.com',
+                link: 'https://wallet.wemdicoin.com',
             },
             {
                 label: tt('navigation.jobs'),
-                link:
-                    'https://recruiting.paylocity.com/recruiting/jobs/List/3288/Steemit-Inc',
+                link: 'https://wemdicoin.com',
             },
             /*
             {
@@ -180,19 +179,19 @@ const SidePanel = ({
         organizational: [
             {
                 label: tt('navigation.api_docs'),
-                link: 'https://developers.steem.io/',
+                link: 'https://developers.wemdicoin.com/',
             },
             {
                 label: tt('navigation.bluepaper'),
-                link: 'https://steem.io/steem-bluepaper.pdf',
+                link: 'https://wemdicoin.com/wemdicoin-bluepaper.pdf',
             },
             {
                 label: tt('navigation.smt_whitepaper'),
-                link: 'https://smt.steem.io/',
+                link: 'https://smt.wemdicoin.com/',
             },
             {
                 label: tt('navigation.whitepaper'),
-                link: 'https://steem.com/SteemWhitePaper.pdf',
+                link: 'https://wemdicoin.com/WEMDIWhitePaper.pdf',
             },
         ],
 
@@ -214,7 +213,7 @@ const SidePanel = ({
             },
             {
                 label: tt('g.sign_up'),
-                link: 'https://signup.steemit.com',
+                link: 'https://signup.wemdicoin.com',
             },
         ],
     };

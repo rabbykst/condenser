@@ -17,7 +17,12 @@ export function setApiCache(cache) {
 const VALID_USERNAME_REGEX = /^[a-z][a-z0-9.-]{2,15}$/;
 
 // Methods that require account parameter validation
-const ACCOUNT_METHODS = ['get_account_posts', 'get_profile', 'get_followers', 'get_following'];
+const ACCOUNT_METHODS = [
+    'get_account_posts',
+    'get_profile',
+    'get_followers',
+    'get_following',
+];
 
 /**
  * Validate username format
@@ -54,25 +59,144 @@ function getAccountFromParams(params) {
     return params.account || params.author || null;
 }
 
-
 export async function callBridge(method, params, pre = 'bridge.') {
-    // Pre-validate account parameter
-    if (shouldValidateAccount(method, params)) {
-        const account = getAccountFromParams(params);
-        if (account && !isValidUsername(account)) {
-            console.log('[callBridge] Skip invalid username: ' + account + ', method: ' + method);
-            // Return appropriate empty result based on method type
+    // WemdiCoin: Handle bridge API calls by mapping to condenser_api equivalents
+
+    // If using bridge prefix, apply method translations
+    if (pre === 'bridge.') {
+        // Map bridge methods to condenser_api equivalents
+        const condenserMethods = {
+            get_discussion: 'condenser_api.get_content',
+            get_account_posts: 'condenser_api.get_discussions_by_blog',
+            get_ranked_posts: 'condenser_api.get_discussions_by_trending',
+        };
+
+        if (condenserMethods[method]) {
+            // Transform params for condenser_api compatibility
+            let apiParams = params;
+
+            // get_account_posts -> get_discussions_by_blog: { sort, account, observer } -> { tag: account, limit: 20 }
             if (method === 'get_account_posts') {
-                return Promise.resolve([]);
-            } else if (method === 'get_profile') {
-                return Promise.resolve(null);
-            } else if (method === 'get_followers' || method === 'get_following') {
-                return Promise.resolve([]);
+                // get_discussions_by_blog takes [account, limit] positional args
+                apiParams = params.account;
+            } else if (method === 'get_ranked_posts') {
+                // get_ranked_posts -> get_discussions_by_trending: takes [{tag, limit}] object param
+                apiParams = [{ tag: '', limit: 20 }];
             }
+
+            return new Promise((resolve, reject) => {
+                api.call(condenserMethods[method], apiParams, (err, data) => {
+                    if (err) reject(err);
+                    else resolve(data);
+                });
+            });
+        }
+
+        // Handle special bridge methods not in condenser_api
+
+        if (method === 'get_profile') {
+            return new Promise((resolve, reject) => {
+                const account = params.account;
+                if (!account) {
+                    resolve(null);
+                    return;
+                }
+                api.call(
+                    'condenser_api.get_accounts',
+                    [[account]],
+                    (err, data) => {
+                        if (err) {
+                            reject(err);
+                        } else if (!data || data.length === 0) {
+                            resolve(null);
+                        } else {
+                            const profile = data[0];
+                            const meta = profile.json_metadata
+                                ? JSON.parse(profile.json_metadata)
+                                : {};
+                            resolve({
+                                name: profile.name,
+                                display_name: profile.name,
+                                about: meta.about || '',
+                                location: meta.location || '',
+                                website: meta.website || '',
+                                profile_image: meta.profile_image || '',
+                                cover_image: meta.cover_image || '',
+                                balance: profile.balance,
+                                sbd_balance: profile.sbd_balance,
+                                vesting_shares: profile.vesting_shares,
+                                delegated_vesting_shares:
+                                    profile.delegated_vesting_shares,
+                                received_vesting_shares:
+                                    profile.received_vesting_shares,
+                                posting_rewards: profile.posting_rewards || 0,
+                                reputation: 0,
+                                post_count: profile.post_count || 0,
+                                blacklists: [],
+                                metadata: {
+                                    profile: {
+                                        name: profile.name,
+                                        about: meta.about || '',
+                                        location: meta.location || '',
+                                        website: meta.website || '',
+                                        profile_image: meta.profile_image || '',
+                                        cover_image: meta.cover_image || '',
+                                    },
+                                },
+                                stats: {
+                                    followers: 0,
+                                    following: 0,
+                                    guest_comments: 0,
+                                    posts_read: 0,
+                                    posted: 0,
+                                    sp: 0,
+                                },
+                            });
+                        }
+                    }
+                );
+            });
+        }
+
+        if (method === 'get_trending_topics') {
+            return new Promise((resolve, reject) => {
+                api.call(
+                    'condenser_api.get_trending_tags',
+                    [params.after_tag || '', params.limit || 12],
+                    (err, data) => {
+                        if (err) reject(err);
+                        else resolve(data);
+                    }
+                );
+            });
+        }
+
+        if (method === 'get_community') {
             return Promise.resolve(null);
+        }
+
+        if (method === 'list_community_roles') {
+            return Promise.resolve([]);
+        }
+
+        if (method === 'list_subscribers') {
+            return Promise.resolve({ subscribers: [], errors: {} });
+        }
+
+        if (method === 'normalize_post') {
+            return Promise.resolve(params.post);
+        }
+
+        if (method === 'get_post_header') {
+            return Promise.resolve({
+                author: params.author,
+                permlink: params.permlink,
+                author_reputation: 0,
+            });
         }
     }
 
+    // Original call for non-bridge methods
     return new Promise(function(resolve, reject) {
         api.call(pre + method, params, function(err, data) {
             if (err) {

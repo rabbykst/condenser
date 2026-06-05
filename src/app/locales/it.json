@@ -54,10 +54,9 @@
         "email": "Email",
         "explore": "Esplora",
         "explore_communities": "Esplora Le Comunità",
-        "feed": "Feed",
+        "feed": "Amici",
         "follow": "Segui",
         "for": "per",
-        "feed": "Amici",
         "friends_feed": "Feed degli Amici",
         "from": "da",
         "go_back": "Indietro",
@@ -244,9 +243,9 @@
         "cannot_increase_reward_of_post_within_the_last_minute_before_payout":
             "Non è possibile aumentare le ricompense del post durante l'ultimo minuto prima del pagamento",
         "only_one_APP_NAME_account_allowed_per_ip_address_every_10_minutes":
-            "è possibile utilizzare un solo Steem account per indirizzo IP ogni 10 minuti",
-        "resteem_this_post": "Fai il resteem di questo post",
-        "reblog": "Resteem",
+            "è possibile utilizzare un solo WEMDI account per indirizzo IP ogni 10 minuti",
+        "resteem_this_post": "Fai il rewemdi di questo post",
+        "reblog": "Rewemdi",
         "write_your_story": "Scrivi la tua storia",
         "remember_voting_and_posting_key":
             "Ricorda la chiave di voto e di pubblicazione",
@@ -272,8 +271,8 @@
             "authors_get_paid_when_people_like_you_upvote_their_post":
                 "Gli autori ricevono un compenso quando gli utenti come te votano il loro post. ",
             "if_you_enjoyed_what_you_read_earn_amount":
-                "Se ti piace quello che hai letto, crea il tuo account oggi e inizia ricevendo STEEM GRATIS!",
-            "free_steem": "STEEM GRATIS!",
+                "Se ti piace quello che hai letto, crea il tuo account oggi e inizia ricevendo WEMDI GRATIS!",
+            "free_steem": "WEMDI GRATIS!",
             "sign_up_earn_steem": "Registrati adesso per guadagnare"
         },
         "next_3_strings_together": {
@@ -299,9 +298,9 @@
         },
         "post_key_warning": {
             "confirm":
-                "You are about to publish a STEEM private key or master password. You will probably lose control of the associated account and all its funds.",
+                "You are about to publish a WEMDI private key or master password. You will probably lose control of the associated account and all its funds.",
             "warning":
-                "Legitimate users, including employees of Steemit Inc., will never ask you for a private key or master password.",
+                "Legitimate users, including employees of WemdiCoin Inc., will never ask you for a private key or master password.",
             "checkbox": "I understand"
         }
     },
@@ -322,13 +321,13 @@
         "learn_more": "Scopri di più",
         "welcome": "Benvenuto",
         "faq": "FAQ",
-        "chat": "Steem Chat",
-        "app_center": "Steemit App Center",
-        "business_center": "Businesses Accepting Steem",
-        "api_docs": "Steemit API Docs",
-        "bluepaper": "Steem Bluepaper",
+        "chat": "WEMDI Chat",
+        "app_center": "WemdiCoin App Center",
+        "business_center": "Businesses Accepting WEMDI",
+        "api_docs": "WemdiCoin API Docs",
+        "bluepaper": "WEMDI Bluepaper",
         "smt_whitepaper": "SMT Whitepaper",
-        "whitepaper": "Steem Whitepaper",
+        "whitepaper": "WEMDI Whitepaper",
         "intro_tagline": "Il denaro parla",
         "intro_paragraph":
             "La tua voce vale qualcosa. Entra nella community che ti paga per pubblicare e curare contenuti di alta qualità."
@@ -425,7 +424,7 @@
     },
     "recoveraccountstep1_jsx": {
         "recover_account_intro":
-            "Può succedere che ogni tanto la chiave personale di un membro di Steemit possa essere compromessa. La funzione \"Recupera account rubato\" dà 30 giorni al legittimo proprietario dell'account per recuperarlo dal momento in cui il ladro cambia la chiave personale. \"Recupera account rubato\" può essere usato solo su %(APP_URL)s se il proprietario dell'account ha precedentemente inserito %(APP_NAME)s come account fidato e accettato i Termini di Servizio di %(APP_NAME)s."
+            "Può succedere che ogni tanto la chiave personale di un membro di WemdiCoin possa essere compromessa. La funzione \"Recupera account rubato\" dà 30 giorni al legittimo proprietario dell'account per recuperarlo dal momento in cui il ladro cambia la chiave personale. \"Recupera account rubato\" può essere usato solo su %(APP_URL)s se il proprietario dell'account ha precedentemente inserito %(APP_NAME)s come account fidato e accettato i Termini di Servizio di %(APP_NAME)s."
     },
     "user_profile": {
         "unknown_account": "Account sconosciuto",
@@ -460,7 +459,7 @@
             "one": "1 post",
             "other": "%(count)s post"
         },
-        "hide_resteems": "Nascondi resteem",
+        "hide_resteems": "Nascondi rewemdi",
         "show_all": "Show All"
     },
     "post_jsx": {
@@ -558,7 +557,7 @@
         "converted_VESTING_TOKEN_can_be_sent_to_yourself_but_can_not_transfer_again":
             "I %(VESTING_TOKEN)s convertiti possono essere spediti a te stesso o a qualcun altro ma non possono non ritrasferirli senza essere convertirli di nuovo in %(LIQUID_TOKEN)s.",
         "part_of_your_steem_power_is_currently_delegated":
-            "Parte del tuo STEEM POWER ti è attualmente delegato. La delegazione è donata per l'influenza o per aiutare i nuovi utenti ad eseguire le azioni su steemit. Il quantitativo delegato può fluttuare."
+            "Parte del tuo WEMDI POWER ti è attualmente delegato. La delegazione è donata per l'influenza o per aiutare i nuovi utenti ad eseguire le azioni su wemdicoin. Il quantitativo delegato può fluttuare."
     },
     "promote_post_jsx": {
         "promote_post": "Promuovi post",
@@ -572,7 +571,7 @@
     "about_jsx": {
         "about_app": "About %(APP_NAME)s",
         "about_app_details":
-            "%(APP_NAME)s è una piattaforma di social media dove tutti vengono ricompensati per la creazione e la cura di contenuti. Utilizza un complesso sistema a punti digitali, chiamato Steem che possiede un valore effettivo per le ricompense digitali attraverso la scoperta dei prezzi di mercato e la liquidità. ",
+            "%(APP_NAME)s è una piattaforma di social media dove tutti vengono ricompensati per la creazione e la cura di contenuti. Utilizza un complesso sistema a punti digitali, chiamato WEMDI che possiede un valore effettivo per le ricompense digitali attraverso la scoperta dei prezzi di mercato e la liquidità. ",
         "learn_more_at_app_url": "Scopri di più  %(APP_URL)s",
         "resources": "Risorse"
     },
@@ -648,7 +647,7 @@
         "password_update_succes":
             "La password dell'account %(accountName)s è stata aggiornata con successo",
         "password_info":
-            "La password o la chiave privata è stata inserita erroneamente. C'è probabilmente un errore di battitura o un inserimento di dati errato. Suggerimento: Una password o una chiave privata generata da Steemit non conterrà mai i caratteri 0 (zero), O (o maiuscola), I (i maiuscola) e l (l minuscola).",
+            "La password o la chiave privata è stata inserita erroneamente. C'è probabilmente un errore di battitura o un inserimento di dati errato. Suggerimento: Una password o una chiave privata generata da WemdiCoin non conterrà mai i caratteri 0 (zero), O (o maiuscola), I (i maiuscola) e l (l minuscola).",
         "enter_your_username": "Inserisci il tuo username",
         "password_or_wif": "Password o WIF",
         "this_operation_requires_your_key_or_master_password":
@@ -656,9 +655,9 @@
         "keep_me_logged_in": "Voglio restare connesso",
         "amazing_community": "una comunità incredibile",
         "to_comment_and_reward_others": "per commentare e premiare gli altri. ",
-        "sign_up_get_steem": "Sign up. Get STEEM",
+        "sign_up_get_steem": "Sign up. Get WEMDI",
         "signup_button": "Sign up now to earn ",
-        "signup_button_emphasis": "FREE STEEM!",
+        "signup_button_emphasis": "FREE WEMDI!",
         "returning_users": "Utenti di ritorno:",
         "join_our": "Unisciti al nostro",
         "sign_transfer": "Sign to complete transfer",
@@ -720,7 +719,7 @@
         "balance_subject_to_3_day_withdraw_waiting_period":
             "Saldo soggetto a 3 giorni di attesa per il prelievo.",
         "move_funds_to_another_account":
-            "Sposta i fondi verso un altro account Steem",
+            "Sposta i fondi verso un altro account WEMDI",
         "protect_funds_by_requiring_a_3_day_withdraw_waiting_period":
             "Proteggi i fondi richiedendo un periodo di attesa di 3 giorni.",
         "withdraw_funds_after_the_required_3_day_waiting_period":
@@ -752,7 +751,7 @@
             "I trasferimenti sono temporaneamente disabilitati.",
         "history": "CRONOLOGIA",
         "redeem_rewards": "Riscuoti le ricompense (Trasferisci sul conto)",
-        "buy_steem_or_steem_power": "Compra STEEM o STEEM POWER"
+        "buy_steem_or_steem_power": "Compra WEMDI o WEMDI POWER"
     },
     "checkloginowner_jsx": {
         "your_password_permissions_were_reduced":

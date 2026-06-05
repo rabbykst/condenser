@@ -1,6 +1,6 @@
 import React from 'react';
 import Icon from 'app/components/elements/Icon';
-import SteemLogo from 'app/components/elements/SteemLogo';
+import WemdiCoinLogo from 'app/components/elements/WemdiCoinLogo';
 
 class NotFound extends React.Component {
     render() {
@@ -9,7 +9,7 @@ class NotFound extends React.Component {
                 <div className="row Header__nav">
                     <div className="small-5 large-4 columns Header__logotype">
                         <a href="/">
-                            <SteemLogo />
+                            <WemdiCoinLogo />
                         </a>
                     </div>
                 </div>

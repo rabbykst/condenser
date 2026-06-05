@@ -4,7 +4,10 @@ import { FormattedDate } from 'react-intl';
 
 export default class DateJoinWrapper extends React.Component {
     render() {
-        let date = this.props.date.replace(' ', 'T');
+        let date = this.props.date;
+        if (!date) return null;
+
+        date = date.replace(' ', 'T');
         if (date[date.length - 1] != 'Z') date += 'Z';
 
         return (

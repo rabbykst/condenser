@@ -257,7 +257,7 @@ export async function serverRender(
         safeStopTimer(requestTimer, 'timing_routerMatch_ms');
         console.error('Routing error:', e.toString(), location);
         return {
-            title: 'Routing error - Steemit',
+            title: 'Routing error - WemdiCoin',
             statusCode: 500,
             body: renderToString(
                 ErrorPage ? <ErrorPage /> : <span>Routing error</span>
@@ -269,7 +269,7 @@ export async function serverRender(
     if (error || !renderProps) {
         console.error('Router error [404]', error, 'props?', !!renderProps);
         return {
-            title: 'Page Not Found - Steemit',
+            title: 'Page Not Found - WemdiCoin',
             statusCode: 404,
             body: renderToString(<NotFound />),
         };
@@ -295,7 +295,7 @@ export async function serverRender(
             // protect for invalid account
             safeStopTimer(requestTimer, 'timing_dataProcessing_ms');
             return {
-                title: 'User Not Found - Steemit',
+                title: 'User Not Found - WemdiCoin',
                 statusCode: 404,
                 body: renderToString(<NotFound />),
             };
@@ -329,7 +329,7 @@ export async function serverRender(
                 // protect on invalid user pages (i.e /user/transferss)
                 safeStopTimer(requestTimer, 'timing_dataProcessing_ms');
                 return {
-                    title: 'Page Not Found - Steemit',
+                    title: 'Page Not Found - WemdiCoin',
                     statusCode: 404,
                     body: renderToString(<NotFound />),
                 };
@@ -366,7 +366,7 @@ export async function serverRender(
         if (location.match(routeRegex.UserProfile)) {
             console.error('User/not found: ', location);
             return {
-                title: 'Page Not Found - Steemit',
+                title: 'Page Not Found - WemdiCoin',
                 statusCode: 404,
                 body: renderToString(<NotFound />),
             };
@@ -376,7 +376,7 @@ export async function serverRender(
             const stack_trace = e.stack || '[no stack]';
             console.error('State/store error: ', msg, stack_trace);
             return {
-                title: 'Server error - Steemit',
+                title: 'Server error - WemdiCoin',
                 statusCode: 500,
                 body: renderToString(<ErrorPage />),
             };
@@ -404,8 +404,8 @@ export async function serverRender(
 
     safeStopTimer(requestTimer, 'timing_serverRender_total');
     return {
-        title: 'Steemit',
-        titleBase: 'Steemit - ',
+        title: 'WemdiCoin',
+        titleBase: 'WemdiCoin - ',
         meta,
         statusCode: status,
         body: Iso.render(app, server_store.getState()),

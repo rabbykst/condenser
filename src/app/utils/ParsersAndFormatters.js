@@ -38,7 +38,8 @@ export function formatDecimal(value, decPlaces = 2, truncate0s = true) {
 }
 
 export function parsePayoutAmount(amount) {
-    return parseFloat(String(amount).replace(/\s[A-Z]*$/, ''));
+    const parsed = parseFloat(String(amount).replace(/\s[A-Z]*$/, ''));
+    return isNaN(parsed) ? 0 : parsed;
 }
 
 /**

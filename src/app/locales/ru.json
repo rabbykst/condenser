@@ -239,7 +239,7 @@
         "cannot_increase_reward_of_post_within_the_last_minute_before_payout":
             "Не удается увеличить вознаграждение за пост в последнюю минуту перед выплатой",
         "only_one_APP_NAME_account_allowed_per_ip_address_every_10_minutes":
-            "Только один Steem аккаунт разрешен с одного IP адреса каждые десять минут",
+            "Только один WEMDI аккаунт разрешен с одного IP адреса каждые десять минут",
         "resteem_this_post": "Поделиться этим постом",
         "reblog": "Поделиться",
         "write_your_story": "Написать свою историю",
@@ -266,8 +266,8 @@
             "authors_get_paid_when_people_like_you_upvote_their_post":
                 "Авторы получают вознаграждение, когда пользователи голосуют за их посты",
             "if_you_enjoyed_what_you_read_earn_amount":
-                "Если Вам понравилось то, что Вы здесь прочитали, создайте свой аккаунт сегодня и начните зарабатывать БЕСПЛАТНЫЕ STEEM-ы!",
-            "free_steem": "БЕСПЛАТНЫЕ STEEM!",
+                "Если Вам понравилось то, что Вы здесь прочитали, создайте свой аккаунт сегодня и начните зарабатывать БЕСПЛАТНЫЕ WEMDI-ы!",
+            "free_steem": "БЕСПЛАТНЫЕ WEMDI!",
             "sign_up_earn_steem": "Зарегистрируйтесь сейчас, чтобы заработать "
         },
         "next_3_strings_together": {
@@ -320,13 +320,13 @@
         "learn_more": "Документация",
         "welcome": "Добро пожаловать",
         "faq": "ЧаВО",
-        "chat": "Чат Steemit",
-        "app_center": "Центр приложений Steemit",
-        "business_center": "Businesses Accepting Steem",
-        "api_docs": "API-документация Steemit",
-        "bluepaper": "Синяя бумага Steem",
+        "chat": "Чат WemdiCoin",
+        "app_center": "Центр приложений WemdiCoin",
+        "business_center": "Businesses Accepting WEMDI",
+        "api_docs": "API-документация WemdiCoin",
+        "bluepaper": "Синяя бумага WEMDI",
         "smt_whitepaper": "Белая книга SMT",
-        "whitepaper": "Белая книга Steem",
+        "whitepaper": "Белая книга WEMDI",
         "intro_tagline": "Здесь говорят деньги.",
         "intro_paragraph":
             "Ваше мнение имеет цену. Присоединяйтесь к сообществу, которое платит за контент и за работу по отбору самого лучшего контента."
@@ -572,7 +572,7 @@
         "converted_VESTING_TOKEN_can_be_sent_to_yourself_but_can_not_transfer_again":
             "Конвертированные %(VESTING_TOKEN)s токены могут быть отправлены себе или кому-либо еще, но не могут быть переданы вновь без конвертации в %(LIQUID_TOKEN)s.",
         "part_of_your_steem_power_is_currently_delegated":
-            "Часть STEEM POWER вам делегирована, это увеличивает ваше влияние на платформе. Количество делегированных токенов со временем может изменяться."
+            "Часть WEMDI POWER вам делегирована, это увеличивает ваше влияние на платформе. Количество делегированных токенов со временем может изменяться."
     },
     "promote_post_jsx": {
         "promote_post": "Продвинуть пост",
@@ -663,7 +663,7 @@
         "password_update_succes":
             "Пароль для %(accountName)s был успешно обновлен",
         "password_info":
-            "Этот пароль или закрытый ключ был введен неправильно. Вероятно, есть ошибка почерка или ввода данных. Подсказка: пароль или закрытый ключ, сгенерированный Steemit, никогда не будет содержать символы 0 (ноль), O (прописная o), I (прописная i) и l (нижний регистр L).",
+            "Этот пароль или закрытый ключ был введен неправильно. Вероятно, есть ошибка почерка или ввода данных. Подсказка: пароль или закрытый ключ, сгенерированный WemdiCoin, никогда не будет содержать символы 0 (ноль), O (прописная o), I (прописная i) и l (нижний регистр L).",
         "enter_your_username": "Введи свое имя пользователя",
         "password_or_wif": "Пароль или WIF",
         "this_operation_requires_your_key_or_master_password":
@@ -672,7 +672,7 @@
         "amazing_community": "удивительное сообщество",
         "to_comment_and_reward_others":
             " комментировать и вознаграждать других.",
-        "sign_up_get_steem": "Sign up. Get STEEM",
+        "sign_up_get_steem": "Sign up. Get WEMDI",
         "signup_button": "Зарегистрируйтесь",
         "signup_button_emphasis": " сейчас!",
         "returning_users": "Вернувшиеся пользователи: ",
@@ -736,7 +736,7 @@
         "balance_subject_to_3_day_withdraw_waiting_period":
             "Вывод баланса из сейфа на обычный счет, занимает 3 дня,",
         "move_funds_to_another_account":
-            "Отправить средства на другой Steem аккаунт.",
+            "Отправить средства на другой WEMDI аккаунт.",
         "protect_funds_by_requiring_a_3_day_withdraw_waiting_period":
             "Защитите средства от вывода 3-х дневным периодом ожидания.",
         "withdraw_funds_after_the_required_3_day_waiting_period":
@@ -767,7 +767,7 @@
         "transfers_are_temporary_disabled": "Переводы временно преостановлены.",
         "history": "ИСТОРИЯ",
         "redeem_rewards": "Получить вознаграждение",
-        "buy_steem_or_steem_power": "Купить STEEM или STEEM POWER"
+        "buy_steem_or_steem_power": "Купить WEMDI или WEMDI POWER"
     },
     "checkloginowner_jsx": {
         "your_password_permissions_were_reduced":
