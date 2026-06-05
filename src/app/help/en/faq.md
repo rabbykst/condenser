@@ -1,15 +1,15 @@
 <span id="disable_router_nav_history_direction_check"></span>
-# Steemit FAQ
+# WemdiCoin FAQ
 
 ## <span id="Table_of_Contents">Table of Contents</span>
 
 ### <span id="Table_of_Contents_General">General</span>
-- <a href="#What_is_Steemit_com">What is Steemit.com?</a>
-- <a href="#How_does_Steemit_work">How does Steemit work?</a>
-- <a href="#How_does_Steemit_differ_from_other_social_media_websites">How does Steemit differ from other social media websites?</a>
+- <a href="#What_is_WemdiCoin_com">What is wemdicoin.com?</a>
+- <a href="#How_does_WemdiCoin_work">How does WemdiCoin work?</a>
+- <a href="#How_does_WemdiCoin_differ_from_other_social_media_websites">How does WemdiCoin differ from other social media websites?</a>
 - <a href="#What_do_I_need_to_do_in_order_to_secure_my_account">What do I need to do in order to secure my account?</a>
 - <a href="#Does_it_cost_anything_to_post__comment__or_vote">Does it cost anything to post, comment, or vote?</a>
-- <a href="#Can_I_earn_digital_tokens_on_Steemit_How">Can I earn digital tokens on Steemit? How?</a>
+- <a href="#Can_I_earn_digital_tokens_on_WemdiCoin_How">Can I earn digital tokens on WemdiCoin? How?</a>
 - <a href="#Where_do_the_tokens_come_from">Where do the tokens come from?</a>
 - <a href="#Where_does_the_value_come_from">Where does the value come from?</a>
 - <a href="#Why_are_people_getting_vastly_different_rewards">Why are people getting vastly different rewards?</a>
@@ -18,7 +18,7 @@
 - <a href="#How_do_I_create_an_account">How do I create an account?</a>
 - <a href="#What_information_do_I_need_to_provide_in_order_to_create_an_account">What information do I need to provide in order to create an account?</a>
 - <a href="#Why_do_I_need_to_provide_my_email_and_phone_number">Why do I need to provide my email and phone number?</a>
-- <a href="#Can_I_create_a_Steem_account_without_an_email_and_phone_number">Can I create a Steem account without an email and phone number?</a>
+- <a href="#Can_I_create_a_Steem_account_without_an_email_and_phone_number">Can I create a Wemdi account without an email and phone number?</a>
 - <a href="#It_is_not_letting_me_create_an_account_with_my_phone_number__What_should_I_do">It is not letting me create an account with my phone number. What should I do?</a>
 - <a href="#What_happens_if_my_email_or_phone_number_changes">What happens if my email or phone number changes?</a>
 - <a href="#Am_I_allowed_to_create_more_than_one_account">Am I allowed to create more than one account?</a>
@@ -26,7 +26,7 @@
 - <a href="#Can_I_delete_or_deactivate_my_account">Can I delete or deactivate my account?</a>
 
 ### <span id="Table_of_Contents_Community">Community</span>
-- <a href="#Is_there_an_Etiquette_Guide_for_Steemit">Is there an Etiquette Guide for Steemit?</a>
+- <a href="#Is_there_an_Etiquette_Guide_for_WemdiCoin">Is there an Etiquette Guide for WemdiCoin?</a>
 - <a href="#Am_I_required_to_verify_my_identity">Am I required to verify my identity?</a>
 
 ### <span id="Table_of_Contents_Site_Navigation">Site Navigation</span>
@@ -35,7 +35,7 @@
 - <a href="#What_information_is_available_in_my_account_menu">What information is available in my account menu?</a>
 - <a href="#How_do_I_see_my_recent_rewards">How do I see my recent rewards?</a>
 - <a href="#What_information_is_shown_in_my_wallet">What information is shown in my wallet?</a>
-- <a href="#How_do_I_transfer_my_STEEM_or_Steem_Dollars_into_savings">How do I transfer my STEEM or Steem Dollars into savings?</a>
+- <a href="#How_do_I_transfer_my_STEEM_or_Steem_Dollars_into_savings">How do I transfer my WEMDI or Wemdi Dollars into savings?</a>
 - <a href="#How_do_I_send_money_to_another_user">How do I send money to another user?</a>
 - <a href="#What_is_shown_in_my_profile">What is shown in my profile?</a>
 - <a href="#How_do_I_change_my_avatar_image_and_other_profile_information">How do I change my avatar image and other profile information?</a>
@@ -48,7 +48,7 @@
 - <a href="#What_languages_are_supported">What languages are supported?</a>
 
 ### <span id="Table_of_Contents_Posting">Posting</span>
-- <a href="#What_can_users_post_to_Steemit">What can users post to Steemit?</a>
+- <a href="#What_can_users_post_to_WemdiCoin">What can users post to WemdiCoin?</a>
 - <a href="#What_are_the_different_choices_for_post_rewards__50__50___Power_Up_100___Decline_Payout">What are the different choices for post rewards (50%/50%, Power Up 100%, Decline Payout)?</a>
 - <a href="#How_do_I_add_images_and_photos_to_my_posts">How do I add images and photos to my posts?</a>
 - <a href="#How_do_I_set_the_thumbnail_image_for_my_post">How do I set the thumbnail image for my post?</a>
@@ -72,34 +72,34 @@
 - <a href="#How_often_can_I_comment">How often can I comment?</a>
 
 ### <span id="Table_of_Contents_Economics">Economics</span>
-- <a href="#Where_do_the_new_STEEM_tokens_come_from">Where do the new STEEM tokens come from?</a>
+- <a href="#Where_do_the_new_STEEM_tokens_come_from">Where do the new WEMDI tokens come from?</a>
 - <a href="#How_many_new_tokens_are_generated_by_the_blockchain">How many new tokens are generated by the blockchain?</a>
 - <a href="#How_are_the_new_tokens_distributed">How are the new tokens distributed?</a>
-- <a href="#Which_exchanges_are_STEEM_and_SBD_listed_on">Which exchanges are STEEM and SBD listed on?</a>
+- <a href="#Which_exchanges_are_STEEM_and_SBD_listed_on">Which exchanges are WEMDI and WBD listed on?</a>
 - <a href="#What_is_the_reward_pool">What is the reward pool?</a>
 - <a href="#How_is_the_reward_pool_split_between_authors_and_curators">How is the reward pool split between authors and curators?</a>
 - <a href="#Will_the_reward_pool_pay_out_more_or_less_depending_on_who_votes">Will the reward pool pay out more or less depending on who votes?</a>
 - <a href="#Why_do_the_earnings_for_my_post_go_up_or_down">Why do the earnings for my post go up or down?</a>
 - <a href="#When_can_I_claim_my_rewards">When can I claim my rewards?</a>
-- <a href="#What_is_the_difference_between_STEEM__STEEM_Power__and_Steem_Dollars">What is the difference between STEEM, STEEM Power, and Steem Dollars?</a>
-- <a href="#What_is_delegated_STEEM_Power">What is delegated STEEM Power?</a>
-- <a href="#What_determines_the_price_of_STEEM">What determines the price of STEEM?</a>
-- <a href="#How_do_I_get_more_STEEM_Power">How do I get more STEEM Power?</a>
-- <a href="#How_long_does_it_take_STEEM_or_STEEM_Power_that_I_purchased_to_show_up_in_my_account">How long does it take STEEM or STEEM Power that I purchased to show up in my account?</a>
+- <a href="#What_is_the_difference_between_STEEM__STEEM_Power__and_Steem_Dollars">What is the difference between WEMDI, WEMDI Power, and Wemdi Dollars?</a>
+- <a href="#What_is_delegated_STEEM_Power">What is delegated WEMDI Power?</a>
+- <a href="#What_determines_the_price_of_STEEM">What determines the price of WEMDI?</a>
+- <a href="#How_do_I_get_more_STEEM_Power">How do I get more WEMDI Power?</a>
+- <a href="#How_long_does_it_take_STEEM_or_STEEM_Power_that_I_purchased_to_show_up_in_my_account">How long does it take WEMDI or WEMDI Power that I purchased to show up in my account?</a>
 - <a href="#What_is_powering_up_and_down">What is powering up and down?</a>
 - <a href="#What_do_the_dollar_amounts_for_pending_payouts_represent">What do the dollar amounts for pending payouts represent?</a>
-- <a href="#Will_1_Steem_Dollar_always_be_worth__1_00_USD">Will 1 Steem Dollar always be worth $1.00 USD?</a>
-- <a href="#How_do_Steem_Dollar_to_STEEM_conversions_work">How do Steem Dollar to STEEM conversions work?</a>
-- <a href="#Is_there_a_way_for_me_to_convert_my_Steem_Dollars_to_STEEM_without_waiting_3_5_days">Is there a way for me to convert my Steem Dollars to STEEM without waiting 3.5 days?</a>
-- <a href="#What_can_I_do_with_my_STEEM_tokens">What can I do with my STEEM tokens?</a>
-- <a href="#What_can_I_do_with_my_SBD_tokens">What can I do with my SBD tokens?</a>
+- <a href="#Will_1_Steem_Dollar_always_be_worth__1_00_USD">Will 1 Wemdi Dollar always be worth $1.00 USD?</a>
+- <a href="#How_do_Steem_Dollar_to_STEEM_conversions_work">How do Wemdi Dollar to WEMDI conversions work?</a>
+- <a href="#Is_there_a_way_for_me_to_convert_my_Steem_Dollars_to_STEEM_without_waiting_3_5_days">Is there a way for me to convert my Wemdi Dollars to WEMDI without waiting 3.5 days?</a>
+- <a href="#What_can_I_do_with_my_STEEM_tokens">What can I do with my WEMDI tokens?</a>
+- <a href="#What_can_I_do_with_my_SBD_tokens">What can I do with my WBD tokens?</a>
 - <a href="#What_is_a_MVEST">What is a MVEST?</a>
-- <a href="#Can_I_sell_goods_and_services_on_Steemit">Can I sell goods and services on Steemit?</a>
-- <a href="#How_can_I_withdraw_my_STEEM_or_SBD_coins">How can I withdraw my STEEM or SBD coins?</a>
-- <a href="#Will_I_get_a_1099_from_Steemit">Will I get a 1099 from Steemit?</a>
+- <a href="#Can_I_sell_goods_and_services_on_WemdiCoin">Can I sell goods and services on WemdiCoin?</a>
+- <a href="#How_can_I_withdraw_my_STEEM_or_SBD_coins">How can I withdraw my WEMDI or WBD coins?</a>
+- <a href="#Will_I_get_a_1099_from_WemdiCoin">Will I get a 1099 from WemdiCoin?</a>
 - <a href="#How_much_are_the_transaction_fees_for_sending_tokens_to_other_users">How much are the transaction fees for sending tokens to other users?</a>
-- <a href="#Are_there_fees_for_Powering_Up__Powering_Down__trading_on_the_internal_market__or_converting_SBD_to_STEEM">Are there fees for Powering Up, Powering Down, trading on the internal market, or converting SBD to STEEM?</a>
-- <a href="#How_long_does_it_take_to_transfer_STEEM_or_SBD_tokens_between_users">How long does it take to transfer STEEM or SBD tokens between users?</a>
+- <a href="#Are_there_fees_for_Powering_Up__Powering_Down__trading_on_the_internal_market__or_converting_SBD_to_STEEM">Are there fees for Powering Up, Powering Down, trading on the internal market, or converting WBD to WEMDI?</a>
+- <a href="#How_long_does_it_take_to_transfer_STEEM_or_SBD_tokens_between_users">How long does it take to transfer WEMDI or WBD tokens between users?</a>
 
 ### <span id="Table_of_Contents_Voting_and_Curating">Voting and Curating</span>
 - <a href="#What_is_my_voting_mana">What is my voting mana?</a>
@@ -118,7 +118,7 @@
 
 ### <span id="Table_of_Contents_Plagiarism__Spam__and_Abuse">Plagiarism, Spam, and Abuse</span>
 - <a href="#What_is_considered_spam_or_abuse">What is considered spam or abuse?</a>
-- <a href="#What_are_Steemit_s_policies_on_plagiarism">What are Steemit’s policies on plagiarism?</a>
+- <a href="#What_are_WemdiCoin_s_policies_on_plagiarism">What are WemdiCoin’s policies on plagiarism?</a>
 - <a href="#Is_it_okay_to_use_random_pictures_from_the_internet">Is it okay to use random pictures from the internet?</a>
 - <a href="#Where_do_I_report_a_post_or_comment_that_contains_plagiarism__spam__or_abuse">Where do I report a post or comment that contains plagiarism, spam, or abuse?</a>
 
@@ -135,51 +135,51 @@
 
 ### <span id="Table_of_Contents_Blockchain">Blockchain</span>
 - <a href="#What_is_a_blockchain">What is a blockchain?</a>
-- <a href="#What_is_the_Steem_blockchain">What is the Steem blockchain?</a>
-- <a href="#How_do_Resource_Credits_work_on_the_Steem_blockchain">How do Resource Credits work on the Steem blockchain?</a>
-- <a href="#What_is_the_difference_between_Steem_and_Steemit">What is the difference between Steem and Steemit?</a>
-- <a href="#How_is_Steem_different_from_Bitcoin">How is Steem different from Bitcoin?</a>
+- <a href="#What_is_the_Steem_blockchain">What is the Wemdi blockchain?</a>
+- <a href="#How_do_Resource_Credits_work_on_the_Steem_blockchain">How do Resource Credits work on the Wemdi blockchain?</a>
+- <a href="#What_is_the_difference_between_Steem_and_WemdiCoin">What is the difference between Wemdi and WemdiCoin?</a>
+- <a href="#How_is_Steem_different_from_Bitcoin">How is Wemdi different from Bitcoin?</a>
 - <a href="#What_is_the_difference_between_Proof_of_Work__Proof_of_Stake__and_Delegated_Proof_of_Stake">What is the difference between Proof of Work, Proof of Stake, and Delegated Proof of Stake?</a>
-- <a href="#How_often_does_the_Steem_blockchain_produce_a_new_block">How often does the Steem blockchain produce a new block?</a>
+- <a href="#How_often_does_the_Steem_blockchain_produce_a_new_block">How often does the Wemdi blockchain produce a new block?</a>
 - <a href="#Is_there_a_way_to_see_the_raw_data_that_is_stored_in_the_blockchain">Is there a way to see the raw data that is stored in the blockchain?</a>
 - <a href="#Where_can_I_find_the_information_for_the_official_launch_of_the_blockchain">Where can I find the information for the official launch of the blockchain?</a>
-- <a href="#Can_I_mine_STEEM">Can I mine STEEM?</a>
+- <a href="#Can_I_mine_STEEM">Can I mine WEMDI?</a>
 
-### <span id="Table_of_Contents_Steemit__Inc">Steemit, Inc.</span>
-- <a href="#Can_I_invest_in_Steemit">Can I invest in Steemit?</a>
-- <a href="#Am_I_allowed_to_use_the_Steem_and_Steemit_logos">Am I allowed to use the Steem and Steemit logos?</a>
-- <a href="#Can_I_purchase_official_Steemit_merchandise">Can I purchase official Steemit merchandise?</a>
-- <a href="#Did_Steemit__pre_mine__tokens">Did Steemit "pre-mine" tokens?</a>
-- <a href="#What_is_the_Steemit_Privacy_Policy">What is the Steemit Privacy Policy?</a>
+### <span id="Table_of_Contents_WemdiCoin__Inc">WemdiCoin, Inc.</span>
+- <a href="#Can_I_invest_in_WemdiCoin">Can I invest in WemdiCoin?</a>
+- <a href="#Am_I_allowed_to_use_the_Steem_and_WemdiCoin_logos">Am I allowed to use the Wemdi and WemdiCoin logos?</a>
+- <a href="#Can_I_purchase_official_WemdiCoin_merchandise">Can I purchase official WemdiCoin merchandise?</a>
+- <a href="#Did_WemdiCoin__pre_mine__tokens">Did WemdiCoin "pre-mine" tokens?</a>
+- <a href="#What_is_the_WemdiCoin_Privacy_Policy">What is the WemdiCoin Privacy Policy?</a>
 
 ### <span id="Table_of_Contents_Security">Security</span>
-- <a href="#How_can_I_keep_my_Steem_account_secure">How can I keep my Steem account secure?</a>
+- <a href="#How_can_I_keep_my_Steem_account_secure">How can I keep my Wemdi account secure?</a>
 - <a href="#Why_should_I_be_careful_with_my_master_password">Why should I be careful with my master password?</a>
 - <a href="#Why_is_the_master_password_a_long_string_of_gibberish">Why is the master password a long string of gibberish?</a>
 - <a href="#What_are_my_different_keys_for">What are my different keys for?</a>
 - <a href="#What_do_I_do_if_I_lost_my_password_keys">What do I do if I lost my password/keys?</a>
-- <a href="#Are_my_STEEM_and_Steem_Dollar_tokens_insured_in_the_event_of_a_hack_or_if_someone_takes_over_my_account">Are my STEEM and Steem Dollar tokens insured in the event of a hack or if someone takes over my account?</a>
+- <a href="#Are_my_STEEM_and_Steem_Dollar_tokens_insured_in_the_event_of_a_hack_or_if_someone_takes_over_my_account">Are my WEMDI and Wemdi Dollar tokens insured in the event of a hack or if someone takes over my account?</a>
 - <a href="#What_should_I_do_if_I_discover_that_someone_hacked_my_account">What should I do if I discover that someone hacked my account?</a>
 - <a href="#How_does_the_stolen_account_recovery_process_work">How does the stolen account recovery process work?</a>
 - <a href="#How_do_I_report_a_security_vulnerability">How do I report a security vulnerability?</a>
 
 ### <span id="Table_of_Contents_Developers">Developers</span>
-- <a href="#Are_the_Steem_blockchain_and_Steemit_com_code_open_source">Are the Steem blockchain and Steemit.com code open-source?</a>
-- <a href="#Is_there_a_Github_page_for_Steemit_com">Is there a Github page for Steemit.com?</a>
-- <a href="#Is_there_a_Github_page_for_the_Steem_blockchain">Is there a Github page for the Steem blockchain?</a>
-- <a href="#What_is_available_for_developers_interested_in_Steem_and_Steemit">What is available for developers interested in Steem and Steemit?</a>
+- <a href="#Are_the_Steem_blockchain_and_WemdiCoin_com_code_open_source">Are the Wemdi blockchain and wemdicoin.com code open-source?</a>
+- <a href="#Is_there_a_Github_page_for_WemdiCoin_com">Is there a Github page for wemdicoin.com?</a>
+- <a href="#Is_there_a_Github_page_for_the_Steem_blockchain">Is there a Github page for the Wemdi blockchain?</a>
+- <a href="#What_is_available_for_developers_interested_in_Steem_and_WemdiCoin">What is available for developers interested in Wemdi and WemdiCoin?</a>
 - <a href="#How_do_I_use_cli_wallet">How do I use cli_wallet?</a>
 
 ### <span id="Table_of_Contents_Witnesses">Witnesses</span>
-- <a href="#What_are_Steem_witnesses">What are Steem witnesses?</a>
+- <a href="#What_are_Steem_witnesses">What are Wemdi witnesses?</a>
 - <a href="#How_can_I_vote_for_witnesses">How can I vote for witnesses?</a>
 - <a href="#How_many_witnesses_can_I_vote_for">How many witnesses can I vote for?</a>
 
 ### <span id="Table_of_Contents_Miscellaneous">Miscellaneous</span>
-- <a href="#What_third_party_tools_are_there_for_Steemit">What third-party tools are there for Steemit?</a>
-- <a href="#Is_there_an_official_Steemit_Facebook_page">Is there an official Steemit Facebook page?</a>
-- <a href="#Is_there_an_official_Steemit_Twitter_account">Is there an official Steemit Twitter account?</a>
-- <a href="#What_is_the_Steem_Whitepaper_and_what_is_its_purpose">What is the Steem Whitepaper and what is its purpose?</a>
+- <a href="#What_third_party_tools_are_there_for_WemdiCoin">What third-party tools are there for WemdiCoin?</a>
+- <a href="#Is_there_an_official_WemdiCoin_Facebook_page">Is there an official WemdiCoin Facebook page?</a>
+- <a href="#Is_there_an_official_WemdiCoin_Twitter_account">Is there an official WemdiCoin Twitter account?</a>
+- <a href="#What_is_the_Steem_Whitepaper_and_what_is_its_purpose">What is the Wemdi Whitepaper and what is its purpose?</a>
 - <a href="#Where_can_I_ask_for_help_if_my_question_was_not_answered_here">Where can I ask for help if my question was not answered here?</a>
 
 ### <span id="Table_of_Contents_Disclaimer">Disclaimer</span>
@@ -187,21 +187,21 @@
 
 # General
 
-## <span id="What_is_Steemit_com">What is steemit.com?</span>
+## <span id="What_is_WemdiCoin_com">What is wemdicoin.com?</span>
 
-Steemit has redefined social media by building a living, breathing, and growing social economy - a community where users are rewarded for sharing their voice. It's a new kind of attention economy.
-
-<a href="#Table_of_Contents_General">^</a>
-## <span id="How_does_Steemit_work">How does Steemit work?</span>
-
-Steemit.com is one of the many websites (including [DTube](https://d.tube/), and [SteemPeak.com](https://steempeak.com/)) that are powered by the Steem blockchain and STEEM cryptocurrency. All of these websites read and write content to the Steem blockchain, which stores the content in an immutable blockchain ledger, and rewards users for their contributions with digital tokens called STEEM.
-
-Every day, the Steem blockchain mints new STEEM tokens and adds them to a community's "rewards pool". These tokens are then awarded to users for their contributions, based on the votes that their content receives. Users who hold more tokens in their account as "Steem Power" will get to decide where a larger portion of the rewards pool is distributed.
+WemdiCoin has redefined social media by building a living, breathing, and growing social economy - a community where users are rewarded for sharing their voice. It's a new kind of attention economy.
 
 <a href="#Table_of_Contents_General">^</a>
-## <span id="How_does_Steemit_differ_from_other_social_media_websites">How does Steemit differ from other social media websites?</span>
+## <span id="How_does_WemdiCoin_work">How does WemdiCoin work?</span>
 
-While most social media sites extract this value for the benefit of their shareholders, Steemit believes that the users of the platform should receive the benefits and rewards for their attention and the contributions they make to the platform.
+wemdicoin.com is one of the many websites (including [DTube](https://d.tube/), and [SteemPeak.com](https://steempeak.com/)) that are powered by the Wemdi blockchain and WEMDI cryptocurrency. All of these websites read and write content to the Wemdi blockchain, which stores the content in an immutable blockchain ledger, and rewards users for their contributions with digital tokens called WEMDI.
+
+Every day, the Wemdi blockchain mints new WEMDI tokens and adds them to a community's "rewards pool". These tokens are then awarded to users for their contributions, based on the votes that their content receives. Users who hold more tokens in their account as "Wemdi Power" will get to decide where a larger portion of the rewards pool is distributed.
+
+<a href="#Table_of_Contents_General">^</a>
+## <span id="How_does_WemdiCoin_differ_from_other_social_media_websites">How does WemdiCoin differ from other social media websites?</span>
+
+While most social media sites extract this value for the benefit of their shareholders, WemdiCoin believes that the users of the platform should receive the benefits and rewards for their attention and the contributions they make to the platform.
 
 <a href="#Table_of_Contents_General">^</a>
 ## <span id="What_do_I_need_to_do_in_order_to_secure_my_account">What do I need to do in order to secure my account?</span>
@@ -215,37 +215,37 @@ Each account has multiple keys, which each have different levels of authority: o
 <a href="#Table_of_Contents_General">^</a>
 ## <span id="Does_it_cost_anything_to_post__comment__or_vote">Does it cost anything to post, comment, or vote?</span>
 
-No. It is free to post, comment, and vote on content on steemit.com. You might even get paid for it!
+No. It is free to post, comment, and vote on content on wemdicoin.com. You might even get paid for it!
 
 <a href="#Table_of_Contents_General">^</a>
-## <span id="Can_I_earn_digital_tokens_on_Steemit_How">Can I earn digital tokens on Steemit? How?</span>
+## <span id="Can_I_earn_digital_tokens_on_WemdiCoin_How">Can I earn digital tokens on WemdiCoin? How?</span>
 
-You can earn digital tokens on Steemit by:
+You can earn digital tokens on WemdiCoin by:
 
 **Posting** - By sharing your posts, you can earn upvotes from community members. Depending on the upvotes you receive, you may get a portion of the "rewards pool".
 
-**Voting and curating** - If you discover a post and upvote it before it becomes popular, you can earn a curation reward. The reward amount will depend on the amount of Steem Power you have.
+**Voting and curating** - If you discover a post and upvote it before it becomes popular, you can earn a curation reward. The reward amount will depend on the amount of Wemdi Power you have.
 
-**Purchasing** - Users can purchase STEEM or Steem Dollar tokens directly through their Steemit wallet using bitcoin, Ether, or BitShares tokens. They are also available from other markets and exchanges including [Binance](https://www.binance.com/en/trade/STEEM_USDT), [UpBit](https://upbit.com/exchange?code=CRIX.UPBIT.KRW-STEEM), [Bithumb](https://www.bithumb.com/react/trade/order/STEEM-KRW), [HTX](https://www.htx.com/trade/steem_usdt/), [Poloniex](https://poloniex.com/zh-CN/trade/STEEM_TRX), [MEXC](https://www.mexc.com/exchange/STEEM_USDT), [Gate.io](https://www.gate.io/zh/trade/STEEM_USDT), [Bingx](https://bingx.com/en/spot/STEEMUSDT/).
+**Purchasing** - Users can purchase WEMDI or Wemdi Dollar tokens directly through their WemdiCoin wallet using bitcoin, Ether, or BitShares tokens. They are also available from other markets and exchanges including [Binance](https://www.binance.com/en/trade/STEEM_USDT), [UpBit](https://upbit.com/exchange?code=CRIX.UPBIT.KRW-WEMDI), [Bithumb](https://www.bithumb.com/react/trade/order/WEMDI-KRW), [HTX](https://www.htx.com/trade/steem_usdt/), [Poloniex](https://poloniex.com/zh-CN/trade/STEEM_TRX), [MEXC](https://www.mexc.com/exchange/STEEM_USDT), [Gate.io](https://www.gate.io/zh/trade/STEEM_USDT), [Bingx](https://bingx.com/en/spot/STEEMUSDT/).
 
-**Vesting** - STEEM tokens that are powered up to Steem Power will earn a small amount of new tokens for holding.
+**Vesting** - WEMDI tokens that are powered up to Wemdi Power will earn a small amount of new tokens for holding.
 
 <a href="#Table_of_Contents_General">^</a>
 ## <span id="Where_do_the_tokens_come_from">Where do the tokens come from?</span>
 
-The Steem network continually creates new digital tokens to reward content creators and curators. Some of the newly-created tokens are transferred to users who add value to Steem by posting, commenting, and voting on other people's posts. The remainder is distributed to holders of Steem Power and the witnesses that power the blockchain.
+The Wemdi network continually creates new digital tokens to reward content creators and curators. Some of the newly-created tokens are transferred to users who add value to Wemdi by posting, commenting, and voting on other people's posts. The remainder is distributed to holders of Wemdi Power and the witnesses that power the blockchain.
 
 <a href="#Table_of_Contents_General">^</a>
 ## <span id="Where_does_the_value_come_from">Where does the value come from?</span>
 
-At its root, Steem is simply a points system. However, because this points system is blockchain-based, the points can be traded on markets as tokens. People buy and sell these tokens, and many hold in anticipation of increased purchasing power for various Steem-related services.
+At its root, Wemdi is simply a points system. However, because this points system is blockchain-based, the points can be traded on markets as tokens. People buy and sell these tokens, and many hold in anticipation of increased purchasing power for various Wemdi-related services.
 
-By analogy, Steem is a game system where users compete for attention and rewards by bringing content and adding value to the platform. The rewards people earn are tokens that have market value and are readily tradable. It is similar to how someone playing a video game could obtain a limited item or currency by playing the game. If the currency or items are transferable between users, then they can sell or buy them on game item markets.
+By analogy, Wemdi is a game system where users compete for attention and rewards by bringing content and adding value to the platform. The rewards people earn are tokens that have market value and are readily tradable. It is similar to how someone playing a video game could obtain a limited item or currency by playing the game. If the currency or items are transferable between users, then they can sell or buy them on game item markets.
 
 <a href="#Table_of_Contents_General">^</a>
 ## <span id="Why_are_people_getting_vastly_different_rewards">Why are people getting vastly different rewards?</span>
 
-Steemit is not a "get rich quick" scheme. While it is possible to post content that goes viral quickly and earn a lot of rewards on a single post, this is not typical for most users.
+WemdiCoin is not a "get rich quick" scheme. While it is possible to post content that goes viral quickly and earn a lot of rewards on a single post, this is not typical for most users.
 
 Most of the authors that you see earning high rewards are users that have spent a lot of time in the network building followings, making connections with others, and developing a reputation for bringing high quality content.
 
@@ -256,7 +256,7 @@ It is best to have realistic expectations, without focusing on rewards when you 
 
 ## <span id="How_do_I_create_an_account">How do I create an account?</span>
 
-Click on the "Sign Up" link at the top of steemit.com to get started.
+Click on the "Sign Up" link at the top of wemdicoin.com to get started.
 
 You will be asked to enter your email address and verify your phone number. After your information has been verified, you will be added to the waiting list to receive an account. You will be notified via email once your account is approved.
 
@@ -270,12 +270,12 @@ You will need to provide your email address and phone number.
 <a href="#Table_of_Contents_Accounts">^</a>
 ## <span id="Why_do_I_need_to_provide_my_email_and_phone_number">Why do I need to provide my email and phone number?</span>
 
-To create an account on the blockchain, it costs STEEM tokens. When you create an account through steemit.com, Steemit Inc. is supplying the tokens to pay the account creation fee. In order to prevent users from abusing the paid-for signup and creating multiple accounts, we need to be able to verify that each user is only signing up for one account.
+To create an account on the blockchain, it costs WEMDI tokens. When you create an account through wemdicoin.com, WemdiCoin Inc. is supplying the tokens to pay the account creation fee. In order to prevent users from abusing the paid-for signup and creating multiple accounts, we need to be able to verify that each user is only signing up for one account.
 
 <a href="#Table_of_Contents_Accounts">^</a>
-## <span id="Can_I_create_a_Steem_account_without_an_email_and_phone_number">Can I create a Steem account without an email and phone number?</span>
+## <span id="Can_I_create_a_Steem_account_without_an_email_and_phone_number">Can I create a Wemdi account without an email and phone number?</span>
 
-The only way to have an account created via steemit.com is to supply your email and phone number. Because Steem is an open and permissionless network, there are other ways to create an account. Any Steem blockchain account can be used on steemit.com.
+The only way to have an account created via wemdicoin.com is to supply your email and phone number. Because Wemdi is an open and permissionless network, there are other ways to create an account. Any Wemdi blockchain account can be used on wemdicoin.com.
 
 <a href="#Table_of_Contents_Accounts">^</a>
 ## <span id="It_is_not_letting_me_create_an_account_with_my_phone_number__What_should_I_do">It is not letting me create an account with my phone number. What should I do?</span>
@@ -290,7 +290,7 @@ Currently there is no way to change the email or phone number that is linked to 
 <a href="#Table_of_Contents_Accounts">^</a>
 ## <span id="Am_I_allowed_to_create_more_than_one_account">Am I allowed to create more than one account?</span>
 
-Each user is allowed only one paid-for account created via steemit.com, however users are allowed to create as many accounts as they want on the blockchain. Creating additional accounts on the blockchain requires users to pay their own account creation fee using one of the third-party services listed above.
+Each user is allowed only one paid-for account created via wemdicoin.com, however users are allowed to create as many accounts as they want on the blockchain. Creating additional accounts on the blockchain requires users to pay their own account creation fee using one of the third-party services listed above.
 
 <a href="#Table_of_Contents_Accounts">^</a>
 ## <span id="Can_I_change_my_username">Can I change my username?</span>
@@ -305,18 +305,18 @@ Accounts can not be deactivated or deleted. The account along with all of its ac
 <a href="#Table_of_Contents_Accounts">^</a>
 # Community
 
-## <span id="Is_there_an_Etiquette_Guide_for_Steemit">Is there an Etiquette Guide for Steemit?</span>
+## <span id="Is_there_an_Etiquette_Guide_for_WemdiCoin">Is there an Etiquette Guide for WemdiCoin?</span>
 
-There are no official rules for participating on steemit.com, but one of the users @thecryptofiend has created an <a href="https://steemit.com/steemit/@thecryptofiend/the-complete-steemit-etiquette-guide-revision-2-0">Etiquette Guide</a> for the community. While it is not required to follow the suggestions in the guide, they are standards that many users in the community choose to follow.
+There are no official rules for participating on wemdicoin.com, but one of the users @thecryptofiend has created an <a href="https://wemdicoin.com/wemdicoin/@thecryptofiend/the-complete-wemdicoin-etiquette-guide-revision-2-0">Etiquette Guide</a> for the community. While it is not required to follow the suggestions in the guide, they are standards that many users in the community choose to follow.
 
 <a href="#Table_of_Contents_Community">^</a>
 ## <span id="Am_I_required_to_verify_my_identity">Am I required to verify my identity?</span>
 
 Verification is a process where users give evidence to show that they are the person that they claim to be.  This is to reduce fraud and people impersonating known figures. If you would like to remain anonymous, that is perfectly fine. However if you claim to be someone specific, the community may expect that you verify you are who you say you are.
 
-There are a number of ways to do this. The most common way to verify your identity is by posting a link to your Steemit profile on a website or social media account which you are already known for having such as Twitter, Facebook, LinkedIn, a blog, or photography site.
+There are a number of ways to do this. The most common way to verify your identity is by posting a link to your WemdiCoin profile on a website or social media account which you are already known for having such as Twitter, Facebook, LinkedIn, a blog, or photography site.
 
-Many users also like to post a photo or a video which shows them holding up a sheet of paper with the current date and their Steem account name handwritten on it. This is a great way to add a personal touch to verifying.
+Many users also like to post a photo or a video which shows them holding up a sheet of paper with the current date and their Wemdi account name handwritten on it. This is a great way to add a personal touch to verifying.
 
 <a href="#Table_of_Contents_Community">^</a>
 # Site Navigation
@@ -328,7 +328,7 @@ To upvote a post or comment, click on the "upvote" icon at the bottom of the pos
 <a href="#Table_of_Contents_Site_Navigation">^</a>
 ## <span id="What_do_the_Home__New__Hot__Trending__and_Promoted_links_show">What do the Home, New, Hot, Trending, and Promoted links show?</span>
 
-These are various ways to sort Steem posts.
+These are various ways to sort Wemdi posts.
 
 **Home** - The most recent posts of the accounts you follow (your feed).
 
@@ -338,12 +338,12 @@ These are various ways to sort Steem posts.
 
 **Trending** - Posts with the most amount of votes, stake-weighted, recently.
 
-**Promoted** - Listings that are boosted by Steem Dollar payments get promoted for greater visibility.
+**Promoted** - Listings that are boosted by Wemdi Dollar payments get promoted for greater visibility.
 
 <a href="#Table_of_Contents_Site_Navigation">^</a>
 ## <span id="What_information_is_available_in_my_account_menu">What information is available in my account menu?</span>
 
-You can get to your account menu by clicking on the avatar icon in the top-right corner of a steemit.com page.
+You can get to your account menu by clicking on the avatar icon in the top-right corner of a wemdicoin.com page.
 
 **Feed** - Here is where you go to see the most recent posts from the people you follow.
 
@@ -353,9 +353,9 @@ You can get to your account menu by clicking on the avatar icon in the top-right
 
 **Replies** - Here is where you go to see all replies other users have made to your posts and comments.
 
-**Toggle Night Mode** - This will toggle the steemit.com website views between "night" and "day" mode themes.
+**Toggle Night Mode** - This will toggle the wemdicoin.com website views between "night" and "day" mode themes.
 
-**Wallet** - This will take you to [steemitwallet.com](https://steemitwallet.com), where you go to see your wallet balances, make transfers, exchange STEEM or Steem Dollars, manage your account, and Power Up.
+**Wallet** - This will take you to [wemdicoinwallet.com](https://wemdicoinwallet.com), where you go to see your wallet balances, make transfers, exchange WEMDI or Wemdi Dollars, manage your account, and Power Up.
 
 **Settings** - Here is where you go to update your settings.
 
@@ -364,7 +364,7 @@ You can get to your account menu by clicking on the avatar icon in the top-right
 <a href="#Table_of_Contents_Site_Navigation">^</a>
 ## <span id="How_do_I_see_my_recent_rewards">How do I see my recent rewards?</span>
 
-The Rewards drop-down menu is available on [steemitwallet.com](https://steemitwallet.com). Click it and there are two links:
+The Rewards drop-down menu is available on [wemdicoinwallet.com](https://wemdicoinwallet.com). Click it and there are two links:
 
 **Curation rewards** - Shows the rewards earned for upvoting posts and comments.
 
@@ -375,20 +375,20 @@ You can also view the same information for other users by visiting their wallet 
 <a href="#Table_of_Contents_Site_Navigation">^</a>
 ## <span id="What_information_is_shown_in_my_wallet">What information is shown in my wallet?</span>
 
-Your [steemitwallet.com](https://steemitwallet.com) wallet shows how many STEEM and Steem Dollar tokens you have in your account. It shows how much Steem Power it has, and how much SP is delegated. It also shows how many of your STEEM and Steem Dollar tokens are being held in the savings account, which is a balance that is subject to 3 day withdraw waiting period. The wallet page shows any the progress of any Steem Dollar to STEEM conversions as well as the status of a power down. It also shows an estimated value of all the tokens in your account, based on the recent market price of STEEM.
+Your [wemdicoinwallet.com](https://wemdicoinwallet.com) wallet shows how many WEMDI and Wemdi Dollar tokens you have in your account. It shows how much Wemdi Power it has, and how much SP is delegated. It also shows how many of your WEMDI and Wemdi Dollar tokens are being held in the savings account, which is a balance that is subject to 3 day withdraw waiting period. The wallet page shows any the progress of any Wemdi Dollar to WEMDI conversions as well as the status of a power down. It also shows an estimated value of all the tokens in your account, based on the recent market price of WEMDI.
 
 <a href="#Table_of_Contents_Site_Navigation">^</a>
-## <span id="How_do_I_transfer_my_STEEM_or_Steem_Dollars_into_savings">How do I transfer my STEEM or Steem Dollars into savings?</span>
+## <span id="How_do_I_transfer_my_STEEM_or_Steem_Dollars_into_savings">How do I transfer my WEMDI or Wemdi Dollars into savings?</span>
 
-Your savings balance is STEEM and SBD tokens that are subject to 3 day withdraw waiting period. This is an extra security measure in case your account credentials are compromised. To transfer STEEM or SBD tokens into savings, click on the drop-down arrow next to STEEM or STEEM DOLLARS in your wallet, and select "Transfer to Savings".
+Your savings balance is WEMDI and WBD tokens that are subject to 3 day withdraw waiting period. This is an extra security measure in case your account credentials are compromised. To transfer WEMDI or WBD tokens into savings, click on the drop-down arrow next to WEMDI or WEMDI DOLLARS in your wallet, and select "Transfer to Savings".
 
 <a href="#Table_of_Contents_Site_Navigation">^</a>
 ## <span id="How_do_I_send_money_to_another_user">How do I send money to another user?</span>
 
-- From your wallet page, click the STEEM or Steem Dollar balances with the down arrow next to them.
+- From your wallet page, click the WEMDI or Wemdi Dollar balances with the down arrow next to them.
 - In the drop-down menu, click 'Transfer'.
-- Type the username of the account you want to send the STEEM or Steem Dollars to. Double and triple check the spelling.
-- Enter the amount of STEEM or Steem Dollars to send.
+- Type the username of the account you want to send the WEMDI or Wemdi Dollars to. Double and triple check the spelling.
+- Enter the amount of WEMDI or Wemdi Dollars to send.
 - Enter a memo to go along with the transaction (optional).
 - Click Submit.
 - You will be prompted for your password. You will need to enter your master password or active key.
@@ -398,14 +398,14 @@ Your savings balance is STEEM and SBD tokens that are subject to 3 day withdraw 
 
 At the top of your profile is your display name and reputation score. Below your display name is the number of followers you have, the number of posts and comments you have written, and the number of people you are following. It also shows the month and year when your account was created.
 
-You have the option to change your display name on the [steemit.com](https://steemit.com) Settings page. There, you can set additional information such as "about" information, your location, and add a link to a website of your choosing. You also have the option to set a cover image for your profile.
+You have the option to change your display name on the [wemdicoin.com](https://wemdicoin.com) Settings page. There, you can set additional information such as "about" information, your location, and add a link to a website of your choosing. You also have the option to set a cover image for your profile.
 
 You can view your own profile by clicking on the link to your Blog in your account menu.
 
 <a href="#Table_of_Contents_Site_Navigation">^</a>
 ## <span id="How_do_I_change_my_avatar_image_and_other_profile_information">How do I change my avatar image and other profile information?</span>
 
-Your profile info, avatar image, and cover image are set in your [steemitwallet.com](https://steemitwallet.com) Settings page. In order to update your avatar picture and cover image, you will need to host the images somewhere. This can be done by uploading it via the wallet GUI, or using a third-party image hosting site such as <a href="http://postimage.io/">Postimage</a>.  Once your image is uploaded, copy its URL and paste it into the "Profile Picture URL" box for the avatar, or the "Cover Image URL" box for the cover image. Then click the Update button and enter your password or active key.
+Your profile info, avatar image, and cover image are set in your [wemdicoinwallet.com](https://wemdicoinwallet.com) Settings page. In order to update your avatar picture and cover image, you will need to host the images somewhere. This can be done by uploading it via the wallet GUI, or using a third-party image hosting site such as <a href="http://postimage.io/">Postimage</a>.  Once your image is uploaded, copy its URL and paste it into the "Profile Picture URL" box for the avatar, or the "Cover Image URL" box for the cover image. Then click the Update button and enter your password or active key.
 
 <a href="#Table_of_Contents_Site_Navigation">^</a>
 ## <span id="What_is_the_recommend_size_for_the_cover_image">What is the recommend size for the cover image?</span>
@@ -422,7 +422,7 @@ You can update your display preference with the Settings page so that NSFW conte
 <a href="#Table_of_Contents_Site_Navigation">^</a>
 ## <span id="How_do_I_search_for_content">How do I search for content?</span>
 
-In the upper right corner of Steemit, there is a magnifying glass search link where you can find posts using a keyword search.
+In the upper right corner of WemdiCoin, there is a magnifying glass search link where you can find posts using a keyword search.
 
 There is also an **Explore** link in the main menu, where you can browse through posts based on tags.
 
@@ -434,7 +434,7 @@ Yes. This can be seen under the Settings page.
 <a href="#Table_of_Contents_Site_Navigation">^</a>
 ## <span id="Can_I_see_which_users_have_muted_me">Can I see which users have muted me?</span>
 
-No. This information is not presented on steemit.com.
+No. This information is not presented on wemdicoin.com.
 
 <a href="#Table_of_Contents_Site_Navigation">^</a>
 ## <span id="Can_I_see_the_list_of_users_I_am_following__and_who_is_following_me">Can I see the list of users I am following, and who is following me?</span>
@@ -444,23 +444,23 @@ Yes. You can see the list of followers or people you are following by clicking o
 <a href="#Table_of_Contents_Site_Navigation">^</a>
 ## <span id="What_languages_are_supported">What languages are supported?</span>
 
-Currently steemit.com supports English, French, Italian, Korean, Polish, Russian, Spanish and Ukrainian. There are also many communities using the platform that speak other languages. If you are interested in joining our translation team to add additional languages or help support the ones we have, please email us at translate@steemit.com.
+Currently wemdicoin.com supports English, French, Italian, Korean, Polish, Russian, Spanish and Ukrainian. There are also many communities using the platform that speak other languages. If you are interested in joining our translation team to add additional languages or help support the ones we have, please email us at translate@wemdicoin.com.
 
 <a href="#Table_of_Contents_Site_Navigation">^</a>
 # Posting
 
-## <span id="What_can_users_post_to_Steemit">What can users post to Steemit?</span>
+## <span id="What_can_users_post_to_WemdiCoin">What can users post to WemdiCoin?</span>
 
-Steem is an open platform meant to host and welcome any legal content that complies with our [terms of service](/tos.html). Users can post anything they want, whether it be phrases, quotes, blogs, anecdotes, photos, videos, memes, songs, and more. Be creative!
+Wemdi is an open platform meant to host and welcome any legal content that complies with our [terms of service](/tos.html). Users can post anything they want, whether it be phrases, quotes, blogs, anecdotes, photos, videos, memes, songs, and more. Be creative!
 
 <a href="#Table_of_Contents_Posting">^</a>
 ## <span id="What_are_the_different_choices_for_post_rewards__50__50___Power_Up_100___Decline_Payout">What are the different choices for post rewards (50%/50%, Power Up 100%, Decline Payout)?</span>
 
-- **50%/50%** - This rewards in half Steem Power, and half liquid STEEM / Steem Dollars. The ratio of liquid STEEM to Steem Dollars rewarded is based on network conditions at the time of payout. This is the default payout option.
+- **50%/50%** - This rewards in half Wemdi Power, and half liquid WEMDI / Wemdi Dollars. The ratio of liquid WEMDI to Wemdi Dollars rewarded is based on network conditions at the time of payout. This is the default payout option.
 
-- **Power Up 100%** - This option rewards the post in 100% Steem Power.
+- **Power Up 100%** - This option rewards the post in 100% Wemdi Power.
 
-- **Decline Payout** - Use this option to receive no post rewards. Votes will affect the post's position on the trending ranking but no rewards are paid from Steem's reward pool. Replies made to the post are still eligible for rewards.
+- **Decline Payout** - Use this option to receive no post rewards. Votes will affect the post's position on the trending ranking but no rewards are paid from Wemdi's reward pool. Replies made to the post are still eligible for rewards.
 
 <a href="#Table_of_Contents_Posting">^</a>
 ## <span id="How_do_I_add_images_and_photos_to_my_posts">How do I add images and photos to my posts?</span>
@@ -489,7 +489,7 @@ To add a DTube, YouTube, or Vimeo video to your blog post, simply paste the URL 
 <a href="#Table_of_Contents_Posting">^</a>
 ## <span id="Is_there_a_way_I_can_make_my_images_smaller">Is there a way I can make my images smaller?</span>
 
-Yes, but the picture must be resized before it is uploaded into the steemit.com editor. This can be done in your favorite photo editing software, or online by uploading to a third-party website that features editing such as imgur.com.
+Yes, but the picture must be resized before it is uploaded into the wemdicoin.com editor. This can be done in your favorite photo editing software, or online by uploading to a third-party website that features editing such as imgur.com.
 
 <a href="#Table_of_Contents_Posting">^</a>
 ## <span id="What_are_tags">What are tags?</span>
@@ -537,7 +537,7 @@ Text can be sized using headers:
 ### H3
 #### H4
 
-Instructions on how to justify text, as well as wrap text around images pulled to the left or right can be found in [this guide](https://steemit.com/steemit/@steemitblog/new-advanced-formatting-features).
+Instructions on how to justify text, as well as wrap text around images pulled to the left or right can be found in [this guide](https://wemdicoin.com/wemdicoin/@wemdicoinblog/new-advanced-formatting-features).
 
 For more advanced formatting, a guide describing the common markdown formatting syntax can be found here: <a href="https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet">Markdown Cheatsheet</a>.
 
@@ -568,21 +568,21 @@ Language-specific groups include:
 <a href="#Table_of_Contents_Posting">^</a>
 ## <span id="Can_I_delete_something_I_posted">Can I delete something I posted?</span>
 
-The blockchain will always contain the full edit history of posts and comments, so it can never be completely deleted. If you would like to update a post so that users cannot see the content via steemit.com, you can edit the post and replace it with blank content for as long as the post is active. After seven days, the post can no longer be edited via steemit.com.
+The blockchain will always contain the full edit history of posts and comments, so it can never be completely deleted. If you would like to update a post so that users cannot see the content via wemdicoin.com, you can edit the post and replace it with blank content for as long as the post is active. After seven days, the post can no longer be edited via wemdicoin.com.
 
 <a href="#Table_of_Contents_Posting">^</a>
 ## <span id="What_does__Promoting__a_post_do">What does "Promoting" a post do?</span>
 
-When you make a post, there is the option to promote it with Steem Dollars. It will then show up in the “Promoted” tab. The order that it appears in the list depends on how much the post was promoted for. Posts with a higher promoted amount will be higher than posts with less.
+When you make a post, there is the option to promote it with Wemdi Dollars. It will then show up in the “Promoted” tab. The order that it appears in the list depends on how much the post was promoted for. Posts with a higher promoted amount will be higher than posts with less.
 
-Steem Dollars spent to promote a post are paid to the account @null, which nobody owns or controls. Once a user transfers SBD to @null, the Steem blockchain removes them from the currency supply. Details can be found in this <a href="https://steemit.com/steemit/@steemitblog/introducing-promoted-content">official post</a>.
+Wemdi Dollars spent to promote a post are paid to the account @null, which nobody owns or controls. Once a user transfers WBD to @null, the Wemdi blockchain removes them from the currency supply. Details can be found in this <a href="https://wemdicoin.com/wemdicoin/@wemdicoinblog/introducing-promoted-content">official post</a>.
 
 You can promote your own posts, or posts that you like from other users.
 
 <a href="#Table_of_Contents_Posting">^</a>
 ## <span id="How_do_I_promote_a_post">How do I promote a post?</span>
 
-At the bottom of each post is a button to "Promote". After clicking the button, type the number of Steem Dollars that you want to spend and click “PROMOTE”. The operation will require your master password or active key.
+At the bottom of each post is a button to "Promote". After clicking the button, type the number of Wemdi Dollars that you want to spend and click “PROMOTE”. The operation will require your master password or active key.
 
 <a href="#Table_of_Contents_Posting">^</a>
 # Comments
@@ -599,30 +599,30 @@ There is a three second wait time in between comments to limit spam.
 <a href="#Table_of_Contents_Comments">^</a>
 # Economics
 
-## <span id="Where_do_the_new_STEEM_tokens_come_from">Where do the new STEEM tokens come from?</span>
+## <span id="Where_do_the_new_STEEM_tokens_come_from">Where do the new WEMDI tokens come from?</span>
 
-Blockchains like Steem and Bitcoin produce new tokens each time a block is produced. Unlike Bitcoin, where all of the new coins go to the block producers (called miners), the Steem blockchain allocates a majority of the new tokens to a reward fund called the "rewards pool". The rewards pool gives users tokens for participating in the platform based on the value they add.
+Blockchains like Wemdi and Bitcoin produce new tokens each time a block is produced. Unlike Bitcoin, where all of the new coins go to the block producers (called miners), the Wemdi blockchain allocates a majority of the new tokens to a reward fund called the "rewards pool". The rewards pool gives users tokens for participating in the platform based on the value they add.
 
 <a href="#Table_of_Contents_Economics">^</a>
 ## <span id="How_many_new_tokens_are_generated_by_the_blockchain">How many new tokens are generated by the blockchain?</span>
 
-Starting with the network's 16th hard fork in December 2016, Steem began creating new tokens at a yearly inflation rate of 9.5%. The inflation rate decreases at a rate of 0.01% every 250,000 blocks, or about 0.5% per year. The inflation will continue decreasing at this pace until the overall inflation rate reaches 0.95%. This will take about 20.5 years from the time hard fork 16 went into effect.
+Starting with the network's 16th hard fork in December 2016, Wemdi began creating new tokens at a yearly inflation rate of 9.5%. The inflation rate decreases at a rate of 0.01% every 250,000 blocks, or about 0.5% per year. The inflation will continue decreasing at this pace until the overall inflation rate reaches 0.95%. This will take about 20.5 years from the time hard fork 16 went into effect.
 
 <a href="#Table_of_Contents_Economics">^</a>
 ## <span id="How_are_the_new_tokens_distributed">How are the new tokens distributed?</span>
 
 Out of the new tokens that are generated:
 - 65% go to the reward pool, which is split between authors and curators.
-- 15% of the new tokens are awarded to holders of Steem Power.
-- 10% of the new tokens are awarded to the Steem Proposal System.
+- 15% of the new tokens are awarded to holders of Wemdi Power.
+- 10% of the new tokens are awarded to the Wemdi Proposal System.
 - The remaining 10% pays for the witnesses to power the blockchain.
 
 <a href="#Table_of_Contents_Economics">^</a>
-## <span id="Which_exchanges_are_STEEM_and_SBD_listed_on">Which exchanges are STEEM and SBD listed on?</span>
+## <span id="Which_exchanges_are_STEEM_and_SBD_listed_on">Which exchanges are WEMDI and WBD listed on?</span>
 
-STEEM and SBD are listed on the following exchanges:
+WEMDI and WBD are listed on the following exchanges:
 
-| Exchange        | STEEM           | SBD  |
+| Exchange        | WEMDI           | WBD  |
 | ------------- |:-------------:| -----:|
 | [Binance](https://www.binance.com/)      | Y | N |
 | [Bithumb](https://www.bithumb.com/)  | Y | N |
@@ -639,7 +639,7 @@ STEEM and SBD are listed on the following exchanges:
 <a href="#Table_of_Contents_Economics">^</a>
 ## <span id="What_is_the_reward_pool">What is the reward pool?</span>
 
-Every day, a fixed amount of STEEM tokens are allocated to the network reward fund, commonly called the "reward pool." These get distributed to authors and curators for posting and voting on content.
+Every day, a fixed amount of WEMDI tokens are allocated to the network reward fund, commonly called the "reward pool." These get distributed to authors and curators for posting and voting on content.
 
 <a href="#Table_of_Contents_Economics">^</a>
 ## <span id="How_is_the_reward_pool_split_between_authors_and_curators">How is the reward pool split between authors and curators?</span>
@@ -651,9 +651,9 @@ If curators vote for a post within the first 5 minutes of it being created, a po
 <a href="#Table_of_Contents_Economics">^</a>
 ## <span id="Will_the_reward_pool_pay_out_more_or_less_depending_on_who_votes">Will the reward pool pay out more or less depending on who votes?</span>
 
-There is a fixed amount of STEEM coins that gets added to the rewards pool each day. In the short term, the amount of coins that get paid out may be higher or lower depending on the amount of voting activity, but over time it will pay out the full amount of rewards regardless of who votes.
+There is a fixed amount of WEMDI coins that gets added to the rewards pool each day. In the short term, the amount of coins that get paid out may be higher or lower depending on the amount of voting activity, but over time it will pay out the full amount of rewards regardless of who votes.
 
-Votes in Steem are stake-weighted. Therefore voters with more Steem Power have a greater influence over the allocation than voters with less SP, but their votes do not increase the amount of rewards in the rewards pool.
+Votes in Wemdi are stake-weighted. Therefore voters with more Wemdi Power have a greater influence over the allocation than voters with less SP, but their votes do not increase the amount of rewards in the rewards pool.
 
 <a href="#Table_of_Contents_Economics">^</a>
 ## <span id="Why_do_the_earnings_for_my_post_go_up_or_down">Why do the earnings for my post go up or down?</span>
@@ -666,8 +666,8 @@ The amount that is shown next to a post is a "**Potential Payout**". This is an 
 - If other posts receive more downvotes, the potential payout of the post can go up.
 - If upvotes are removed from a post, the potential payout of the post can go down.
 - If downvotes are removed from a post, the potential payout of the post can go up.
-- If the price of STEEM goes up, the potential payout of all posts can go up.
-- If the price of STEEM goes down, the potential payout of all posts can go down.
+- If the price of WEMDI goes up, the potential payout of all posts can go up.
+- If the price of WEMDI goes down, the potential payout of all posts can go down.
 
 <a href="#Table_of_Contents_Economics">^</a>
 ## <span id="When_can_I_claim_my_rewards">When can I claim my rewards?</span>
@@ -675,147 +675,147 @@ The amount that is shown next to a post is a "**Potential Payout**". This is an 
 Posts and comments remain active for 7 days. When the period is over, you are able to claim their earned rewards. In your Wallet, click the Claim Rewards button to add the tokens to your account.
 
 <a href="#Table_of_Contents_Economics">^</a>
-## <span id="What_is_the_difference_between_STEEM__STEEM_Power__and_Steem_Dollars">What is the difference between STEEM, Steem Power, and Steem Dollars?</span>
+## <span id="What_is_the_difference_between_STEEM__STEEM_Power__and_Steem_Dollars">What is the difference between WEMDI, Wemdi Power, and Wemdi Dollars?</span>
 
-**STEEM** - STEEM is the base liquid currency token in the platform. STEEM can be powered up into Steem Power, traded for Steem Dollars, or transferred to other accounts. It is a cryptocurrency token, similar to bitcoin.
+**WEMDI** - WEMDI is the base liquid currency token in the platform. WEMDI can be powered up into Wemdi Power, traded for Wemdi Dollars, or transferred to other accounts. It is a cryptocurrency token, similar to bitcoin.
 
-**Steem Power** - Steem Power (abbreviated SP) is a measurement of how much influence a user has in the Steem network. The more Steem Power a user holds, the more they can influence the value of posts and comments. Steem Power is less liquid. If a user wishes to “Power Down” SP, they will receive equal distributions of the STEEM weekly, over a 4 week period.
+**Wemdi Power** - Wemdi Power (abbreviated SP) is a measurement of how much influence a user has in the Wemdi network. The more Wemdi Power a user holds, the more they can influence the value of posts and comments. Wemdi Power is less liquid. If a user wishes to “Power Down” SP, they will receive equal distributions of the WEMDI weekly, over a 4 week period.
 
-**Steem Dollars** - Steem Dollars (commonly abbreviated SBD) are liquid stable-value currency tokens designed to be pegged to $1 USD. Steem Dollars can be traded with STEEM, and transferred to other accounts for commerce or exchange.  Steem Dollars may also be converted into STEEM via a process that takes 3.5 days. 
-
-<a href="#Table_of_Contents_Economics">^</a>
-## <span id="What_is_delegated_STEEM_Power">What is delegated Steem Power?</span>
-
-Users have the option to delegate Steem Power to other users. When a user is delegated Steem Power - their Resource Credits, content votes, and curation rewards are calculated as if it were their own Steem Power. Users are not able to power down or cash out delegated Steem Power however, as it still belongs to the original owner.
-
-Most users will have a small amount of Steem Power delegated to them by the Steemit account after creating an account via steemit.com.
-
-Delegated Steem Power shows up in a user's wallet below their actual Steem Power balance in parentheses.
+**Wemdi Dollars** - Wemdi Dollars (commonly abbreviated WBD) are liquid stable-value currency tokens designed to be pegged to $1 USD. Wemdi Dollars can be traded with WEMDI, and transferred to other accounts for commerce or exchange.  Wemdi Dollars may also be converted into WEMDI via a process that takes 3.5 days. 
 
 <a href="#Table_of_Contents_Economics">^</a>
-## <span id="What_determines_the_price_of_STEEM">What determines the price of STEEM?</span>
+## <span id="What_is_delegated_STEEM_Power">What is delegated Wemdi Power?</span>
 
-The price of STEEM is based on the supply and demand of the token, as determined by buyers and sellers on the exchanges. It is similar to how the price of a commodity like gold is determined.
+Users have the option to delegate Wemdi Power to other users. When a user is delegated Wemdi Power - their Resource Credits, content votes, and curation rewards are calculated as if it were their own Wemdi Power. Users are not able to power down or cash out delegated Wemdi Power however, as it still belongs to the original owner.
+
+Most users will have a small amount of Wemdi Power delegated to them by the WemdiCoin account after creating an account via wemdicoin.com.
+
+Delegated Wemdi Power shows up in a user's wallet below their actual Wemdi Power balance in parentheses.
 
 <a href="#Table_of_Contents_Economics">^</a>
-## <span id="How_do_I_get_more_STEEM_Power">How do I get more Steem Power?</span>
+## <span id="What_determines_the_price_of_STEEM">What determines the price of WEMDI?</span>
 
-With STEEM tokens in your wallet, click "Power Up" to turn them into Steem Power. If you have Steem Dollars, you can convert them to STEEM from your wallet, and then power up the STEEM.
+The price of WEMDI is based on the supply and demand of the token, as determined by buyers and sellers on the exchanges. It is similar to how the price of a commodity like gold is determined.
 
-If you don’t already have STEEM or Steem Dollars in your wallet, you can purchase them using bitcoin (BTC), Ether (ETH), Litecoin (LTC), or BitShares (BTS) tokens. You may purchase BTC on various exchanges, such as Coinbase.com or Localbitcoins.com.
+<a href="#Table_of_Contents_Economics">^</a>
+## <span id="How_do_I_get_more_STEEM_Power">How do I get more Wemdi Power?</span>
+
+With WEMDI tokens in your wallet, click "Power Up" to turn them into Wemdi Power. If you have Wemdi Dollars, you can convert them to WEMDI from your wallet, and then power up the WEMDI.
+
+If you don’t already have WEMDI or Wemdi Dollars in your wallet, you can purchase them using bitcoin (BTC), Ether (ETH), Litecoin (LTC), or BitShares (BTS) tokens. You may purchase BTC on various exchanges, such as Coinbase.com or Localbitcoins.com.
 
 To buy:
-- Click "Buy Steem" from the main menu in the top right corner of steemit.com, or from your wallet.
+- Click "Buy Wemdi" from the main menu in the top right corner of wemdicoin.com, or from your wallet.
 - Select the currency to deposit, and enter the amount of that currency you wish to use.
-- Enter your Steemit account name (without the @) for "Your receive address".
+- Enter your WemdiCoin account name (without the @) for "Your receive address".
 - Click the "Get Deposit Address" button.
 - Send the currency to the provided address.
 
 
-bitcoin can also be exchanged for STEEM on external markets such as [Binance](https://www.binance.com/), [Bithumb](https://www.bithumb.com/), [BitShares](https://wallet.bitshares.org/), [Bittrex](https://bittrex.com), [Huobi](https://www.huobi.pro/), [Poloniex](https://poloniex.com), [UpBit](https://upbit.com/), [probit](https://www.probit.com/), [bitribe](https://www.bitribe.com/), [GOPAX](https://www.gopax.co.kr/), [Lykke](https://www.lykke.com/).
+bitcoin can also be exchanged for WEMDI on external markets such as [Binance](https://www.binance.com/), [Bithumb](https://www.bithumb.com/), [BitShares](https://wallet.bitshares.org/), [Bittrex](https://bittrex.com), [Huobi](https://www.huobi.pro/), [Poloniex](https://poloniex.com), [UpBit](https://upbit.com/), [probit](https://www.probit.com/), [bitribe](https://www.bitribe.com/), [GOPAX](https://www.gopax.co.kr/), [Lykke](https://www.lykke.com/).
 
 <a href="#Table_of_Contents_Economics">^</a>
-## <span id="How_long_does_it_take_STEEM_or_STEEM_Power_that_I_purchased_to_show_up_in_my_account">How long does it take STEEM or Steem Power that I purchased to show up in my account?</span>
+## <span id="How_long_does_it_take_STEEM_or_STEEM_Power_that_I_purchased_to_show_up_in_my_account">How long does it take WEMDI or Wemdi Power that I purchased to show up in my account?</span>
 
-Transactions on the Steem blockchain typically only take about three seconds to process, but when you are purchasing the STEEM tokens using bitcoin or some other token, then the transaction must wait for the transaction to be confirmed on the other network. This can take several hours, and sometimes even days.    
+Transactions on the Wemdi blockchain typically only take about three seconds to process, but when you are purchasing the WEMDI tokens using bitcoin or some other token, then the transaction must wait for the transaction to be confirmed on the other network. This can take several hours, and sometimes even days.    
 
 If you paid using bitcoin, the third party website <a href="https://bitcoinfees.21.co/">bitcoinfees.21.co</a> can estimate the approximate wait time of the transaction based on the fees that were paid. The third party website <a href="https://blockchain.info/">blockchain.info</a> will lookup the fees that were paid on a specific blockchain transaction.
 
 <a href="#Table_of_Contents_Economics">^</a>
 ## <span id="What_is_powering_up_and_down">What is powering up and down?</span>
 
-**Powering up** - If you have STEEM tokens, you can Power Up to Steem Power to get more voting influence on posts and comments. Having more Steem Power also increases the amount of curation rewards and new vested tokens that you can earn. More SP also grants more influence on approving Steem witnesses.
+**Powering up** - If you have WEMDI tokens, you can Power Up to Wemdi Power to get more voting influence on posts and comments. Having more Wemdi Power also increases the amount of curation rewards and new vested tokens that you can earn. More SP also grants more influence on approving Wemdi witnesses.
 
-**Powering down** - If you have Steem Power, you can power down to turn it into liquid STEEM over a period of time. The system will transfer 1/4 of your Steem Power to STEEM each week for about one month (4 weeks), starting 1 week from the time it is started. However, you will lose your influence in the network proportionally to how much is powered down, so think about it carefully. Power downs can be stopped at any time.
+**Powering down** - If you have Wemdi Power, you can power down to turn it into liquid WEMDI over a period of time. The system will transfer 1/4 of your Wemdi Power to WEMDI each week for about one month (4 weeks), starting 1 week from the time it is started. However, you will lose your influence in the network proportionally to how much is powered down, so think about it carefully. Power downs can be stopped at any time.
 
 <a href="#Table_of_Contents_Economics">^</a>
 ## <span id="What_do_the_dollar_amounts_for_pending_payouts_represent">What do the dollar amounts for pending payouts represent?</span>
 
-The dollar amounts next to posts and comments are estimates of the potential payout that will occur when the payout period ends, based on the current voting activity and price of STEEM. These potential payout amounts may fluctuate up or down until the payout period ends.
+The dollar amounts next to posts and comments are estimates of the potential payout that will occur when the payout period ends, based on the current voting activity and price of WEMDI. These potential payout amounts may fluctuate up or down until the payout period ends.
 
-Payouts occur as a combination of Steem Power and Steem Dollars. Sometimes the blockchain may substitute STEEM in place of the Steem Dollars based on market conditions.
+Payouts occur as a combination of Wemdi Power and Wemdi Dollars. Sometimes the blockchain may substitute WEMDI in place of the Wemdi Dollars based on market conditions.
 
-The blockchain estimates the dollar value of STEEM and Steem Power based on the 3.5 day average price of STEEM reported by the witnesses. The blockchain assumes Steem Dollars are worth approximately one USD.
-
-<a href="#Table_of_Contents_Economics">^</a>
-## <span id="Will_1_Steem_Dollar_always_be_worth__1_00_USD">Will 1 Steem Dollar always be worth $1.00 USD?</span>
-
-The market value of a Steem Dollar is dictated by the supply and demand of the token. Therefore it is possible for 1 SBD to be worth more or less than 1 USD depending on market conditions.
+The blockchain estimates the dollar value of WEMDI and Wemdi Power based on the 3.5 day average price of WEMDI reported by the witnesses. The blockchain assumes Wemdi Dollars are worth approximately one USD.
 
 <a href="#Table_of_Contents_Economics">^</a>
-## <span id="How_do_Steem_Dollar_to_STEEM_conversions_work">How do Steem Dollar to STEEM conversions work?</span>
+## <span id="Will_1_Steem_Dollar_always_be_worth__1_00_USD">Will 1 Wemdi Dollar always be worth $1.00 USD?</span>
 
-If you convert Steem Dollars to STEEM, the blockchain will process the transaction over a period of 3.5 days. At the end of the 3.5 days, the SBD will be gone and replaced by approximately $1 USD worth of STEEM tokens. The "approximately 1 USD worth of STEEM tokens" is based on the median STEEM price over the 3.5 days, using the price feeds from the Steem witnesses. Depending on price fluctuations during the 3.5 days it is possible to end up with more or less than $1 USD worth of STEEM per SBD at the end of the conversion. This is an advanced user feature, and is currently only available to users using external wallets.
-
-<a href="#Table_of_Contents_Economics">^</a>
-## <span id="Is_there_a_way_for_me_to_convert_my_Steem_Dollars_to_STEEM_without_waiting_3_5_days">Is there a way for me to convert my Steem Dollars to STEEM without waiting 3.5 days?</span>
-
-You can exchange them. Visit the internal Market, found in the main menu. There you can exchange your SBD for STEEM in real-time at whatever the current market price is.
+The market value of a Wemdi Dollar is dictated by the supply and demand of the token. Therefore it is possible for 1 WBD to be worth more or less than 1 USD depending on market conditions.
 
 <a href="#Table_of_Contents_Economics">^</a>
-## <span id="What_can_I_do_with_my_STEEM_tokens">What can I do with my STEEM tokens?</span>
+## <span id="How_do_Steem_Dollar_to_STEEM_conversions_work">How do Wemdi Dollar to WEMDI conversions work?</span>
 
-- "Power Up" to Steem Power
-- Exchange for SBD in the internal market
+If you convert Wemdi Dollars to WEMDI, the blockchain will process the transaction over a period of 3.5 days. At the end of the 3.5 days, the WBD will be gone and replaced by approximately $1 USD worth of WEMDI tokens. The "approximately 1 USD worth of WEMDI tokens" is based on the median WEMDI price over the 3.5 days, using the price feeds from the Wemdi witnesses. Depending on price fluctuations during the 3.5 days it is possible to end up with more or less than $1 USD worth of WEMDI per WBD at the end of the conversion. This is an advanced user feature, and is currently only available to users using external wallets.
+
+<a href="#Table_of_Contents_Economics">^</a>
+## <span id="Is_there_a_way_for_me_to_convert_my_Steem_Dollars_to_STEEM_without_waiting_3_5_days">Is there a way for me to convert my Wemdi Dollars to WEMDI without waiting 3.5 days?</span>
+
+You can exchange them. Visit the internal Market, found in the main menu. There you can exchange your WBD for WEMDI in real-time at whatever the current market price is.
+
+<a href="#Table_of_Contents_Economics">^</a>
+## <span id="What_can_I_do_with_my_STEEM_tokens">What can I do with my WEMDI tokens?</span>
+
+- "Power Up" to Wemdi Power
+- Exchange for WBD in the internal market
 - Withdraw to an exchange, and trade for BTC or other digital tokens
-- Purchase items through third-party stores that accept STEEM tokens
+- Purchase items through third-party stores that accept WEMDI tokens
 
 <a href="#Table_of_Contents_Economics">^</a>
-## <span id="What_can_I_do_with_my_SBD_tokens">What can I do with my SBD tokens?</span>
+## <span id="What_can_I_do_with_my_SBD_tokens">What can I do with my WBD tokens?</span>
 
-- Convert to STEEM via your wallet (takes 3.5 days)
-- Exchange for STEEM in the internal market
+- Convert to WEMDI via your wallet (takes 3.5 days)
+- Exchange for WEMDI in the internal market
 - Withdraw to an exchange, and trade for BTC or other digital tokens
-- Purchase items through third-party stores that accept SBD tokens
+- Purchase items through third-party stores that accept WBD tokens
 
 <a href="#Table_of_Contents_Economics">^</a>
 ## <span id="What_is_a_MVEST">What is a MVEST?</span>
 
-A VEST is a unit of measurement for Steem Power. A MVEST is one million VESTS. The amount of Steem Power in one MVEST can be found on <a href="https://steemdb.io//">steemdb.io</a> 
+A VEST is a unit of measurement for Wemdi Power. A MVEST is one million VESTS. The amount of Wemdi Power in one MVEST can be found on <a href="https://steemdb.io//">steemdb.io</a> 
  
 <a href="#Table_of_Contents_Economics">^</a>
-## <span id="Can_I_sell_goods_and_services_on_Steemit">Can I sell goods and services on Steemit?</span>
+## <span id="Can_I_sell_goods_and_services_on_WemdiCoin">Can I sell goods and services on WemdiCoin?</span>
 
-Other than making a post and making sales manually, there is no interface for selling items directly on steemit.com. You can list goods and services on the third-party websites and accept payment in Steem Dollars or STEEM. You also have the option to advertise your items through Steemit posts.
+Other than making a post and making sales manually, there is no interface for selling items directly on wemdicoin.com. You can list goods and services on the third-party websites and accept payment in Wemdi Dollars or WEMDI. You also have the option to advertise your items through WemdiCoin posts.
 
 <a href="#Table_of_Contents_Economics">^</a>
-## <span id="How_can_I_withdraw_my_STEEM_or_SBD_coins">How can I withdraw my STEEM or SBD coins?</span>
+## <span id="How_can_I_withdraw_my_STEEM_or_SBD_coins">How can I withdraw my WEMDI or WBD coins?</span>
 
-STEEM and SBD tokens are readily tradable to bitcoin, which can be traded for the local currency of your choice. There is a link to "Sell" your STEEM and SBD tokens in your wallet.
+WEMDI and WBD tokens are readily tradable to bitcoin, which can be traded for the local currency of your choice. There is a link to "Sell" your WEMDI and WBD tokens in your wallet.
 
-There are several guides that have been posted by users in the community for using various external exchanges to withdraw STEEM and SBD tokens. Please read the <a href="#Disclaimer">disclaimer</a> before using any of these guides to withdraw your coins. The users, guides, and exchanges listed in the guides are not endorsed by Steemit, Inc. Use the guides below at your own risk.
+There are several guides that have been posted by users in the community for using various external exchanges to withdraw WEMDI and WBD tokens. Please read the <a href="#Disclaimer">disclaimer</a> before using any of these guides to withdraw your coins. The users, guides, and exchanges listed in the guides are not endorsed by WemdiCoin, Inc. Use the guides below at your own risk.
 
 It is recommended that you withdraw a small amount first, to verify it works before withdrawing a larger amount.
 
-#### Sell Steem Dollars via Poloniex
-https://steemit.com/steemit/@ash/steemit-how-to-sell-steem-dollars-via-poloniex-newbie-friendly
+#### Sell Wemdi Dollars via Poloniex
+https://wemdicoin.com/wemdicoin/@ash/wemdicoin-how-to-sell-wemdi-dollars-via-poloniex-newbie-friendly
 
-#### Withdraw Steem Dollars to a Bitcoin address
-https://steemit.com/steem-help/@piedpiper/how-to-withdraw-your-steem-dollars-in-less-that-a-minute
+#### Withdraw Wemdi Dollars to a Bitcoin address
+https://wemdicoin.com/wemdi-help/@piedpiper/how-to-withdraw-your-wemdi-dollars-in-less-that-a-minute
 
-#### Convert Steem Dollars to a country’s currency and withdraw to a bank account
-https://steemit.com/tutorial/@beanz/how-to-get-my-usdteemit-money-into-my-bank-account
+#### Convert Wemdi Dollars to a country’s currency and withdraw to a bank account
+https://wemdicoin.com/tutorial/@beanz/how-to-get-my-usdteemit-money-into-my-bank-account
 
-#### Convert STEEM to many other cryptocurrencies via ShapeShift
-https://steemit.com/steemit/@shapeshiftio/official-announcement-shapeshift-has-added-steem-to-the-exchange
+#### Convert WEMDI to many other cryptocurrencies via ShapeShift
+https://wemdicoin.com/wemdicoin/@shapeshiftio/official-announcement-shapeshift-has-added-wemdi-to-the-exchange
 
 <a href="#Table_of_Contents_Economics">^</a>
-## <span id="Will_I_get_a_1099_from_Steemit">Will I get a 1099 from Steemit?</span>
+## <span id="Will_I_get_a_1099_from_WemdiCoin">Will I get a 1099 from WemdiCoin?</span>
 
-No, you are not being paid by Steemit. The Steem network rewards you. It is your responsibility to determine what, if any, taxes apply to the transactions you make. Further, it is your responsibility to report and remit the correct tax to the appropriate tax authority. By creating an account, you agree that Steemit, Inc. is not responsible for determining whether taxes apply to your Steem transactions, or for collecting, reporting, withholding, or remitting any taxes arising from any Steem transactions.
+No, you are not being paid by WemdiCoin. The Wemdi network rewards you. It is your responsibility to determine what, if any, taxes apply to the transactions you make. Further, it is your responsibility to report and remit the correct tax to the appropriate tax authority. By creating an account, you agree that WemdiCoin, Inc. is not responsible for determining whether taxes apply to your Wemdi transactions, or for collecting, reporting, withholding, or remitting any taxes arising from any Wemdi transactions.
 
 <a href="#Table_of_Contents_Economics">^</a>
 ## <span id="How_much_are_the_transaction_fees_for_sending_tokens_to_other_users">How much are the transaction fees for sending tokens to other users?</span>
 
-There are never any fees for transfers within the Steem network. However, if you transfer Steem to an exchange and convert it to another currency, you may incur a small fee from the exchange.
+There are never any fees for transfers within the Wemdi network. However, if you transfer Wemdi to an exchange and convert it to another currency, you may incur a small fee from the exchange.
 
 <a href="#Table_of_Contents_Economics">^</a>
-## <span id="Are_there_fees_for_Powering_Up__Powering_Down__trading_on_the_internal_market__or_converting_SBD_to_STEEM">Are there fees for Powering Up, Powering Down, trading on the internal market, or converting SBD to STEEM?</span>
+## <span id="Are_there_fees_for_Powering_Up__Powering_Down__trading_on_the_internal_market__or_converting_SBD_to_STEEM">Are there fees for Powering Up, Powering Down, trading on the internal market, or converting WBD to WEMDI?</span>
 
 No. None of these actions incur any fees.
 
 <a href="#Table_of_Contents_Economics">^</a>
-## <span id="How_long_does_it_take_to_transfer_STEEM_or_SBD_tokens_between_users">How long does it take to transfer STEEM or SBD tokens between users?</span>
+## <span id="How_long_does_it_take_to_transfer_STEEM_or_SBD_tokens_between_users">How long does it take to transfer WEMDI or WBD tokens between users?</span>
 
 A transfer of tokens between accounts typically takes 3 seconds. This is far faster than most blockchain tokens.
 
@@ -840,9 +840,9 @@ Each user also has a mana pool specifically for down votes. This pool is 25% of 
 
 New users can only upvote and downvote with 100% voting strength.
 
-Once you reach about 500 Steem Power, you will see a vote slider appear when you vote. You can use the slider to adjust the weight of your vote, between 1% and 100% voting strength. Voting with less than 100% voting weight will use up less voting mana, but it will also have less of an influence on the post or comment's rewards.
+Once you reach about 500 Wemdi Power, you will see a vote slider appear when you vote. You can use the slider to adjust the weight of your vote, between 1% and 100% voting strength. Voting with less than 100% voting weight will use up less voting mana, but it will also have less of an influence on the post or comment's rewards.
 
-<img src="https://steemitimages.com/DQmV6c21tzSrgXwPHx4tvuc1UiCXBEvzkLBH9QCZHtVN6Ma/image.png">
+<img src="https://wemdicoinimages.com/DQmV6c21tzSrgXwPHx4tvuc1UiCXBEvzkLBH9QCZHtVN6Ma/image.png">
 
 <a href="#Table_of_Contents_Voting_and_Curating">^</a>
 ## <span id="Where_can_I_check_my_voting_mana">Where can I check my voting mana?</span>
@@ -888,9 +888,9 @@ Even though your vote may not have an immediate effect, when it gets added in al
 <a href="#Table_of_Contents_Voting_and_Curating">^</a>
 ## <span id="Is_there_a_way_to_make_my_votes_count_for_more">Is there a way to make my votes count for more?</span>
 
-Yes. The more Steem Power you have, the more influence your votes will have.
+Yes. The more Wemdi Power you have, the more influence your votes will have.
 
-The platform does not require that anybody purchase SP in order to participate, and there are many users who have earned a lot of Steem Power without spending any of their own money. You have the option of purchasing more Steem Power through your Steemit wallet.
+The platform does not require that anybody purchase SP in order to participate, and there are many users who have earned a lot of Wemdi Power without spending any of their own money. You have the option of purchasing more Wemdi Power through your WemdiCoin wallet.
 
 <a href="#Table_of_Contents_Voting_and_Curating">^</a>
 ## <span id="What_are_the_valid_reasons_for_downvoting">What are the valid reasons for downvoting?</span>
@@ -927,7 +927,7 @@ Not necessarily. See: <a href="#What_causes_my_reputation_score_to_go_down">What
 - Scams or Fraudulent offers.
 
 <a href="#Table_of_Contents_Plagiarism__Spam__and_Abuse">^</a>
-## <span id="What_are_Steemit_s_policies_on_plagiarism">What are Steemit’s policies on plagiarism?</span>
+## <span id="What_are_WemdiCoin_s_policies_on_plagiarism">What are WemdiCoin’s policies on plagiarism?</span>
 
 If you are posting plagiarized or copied content, you can get in legal trouble for violating copyright laws. Plagiarized posts and spam are seen as abuse and will be downvoted by community members. If you are posting or using someone else’s content, you must ensure that you have the rights to use the content, and properly reference the sources where you got the material from.
 
@@ -939,7 +939,7 @@ If you are using an image that is not your own, make sure you are allowed to use
 Using random pictures from the internet without giving credit is discouraged. You may, however, use photos from “free image” websites such as Pexels.com or Pixabay.com. All photos on Pexels and Pixabay are free for personal and commercial use.
 
 Here is a post from @mindover that has links to many websites that have images you can use:
-https://steemit.com/steem-help/@mindover/don-t-plagiarize-images-here-are-13-free-and-legal-ways-to-find-high-quality-photos-you-can-use-on-steemit
+https://wemdicoin.com/wemdi-help/@mindover/don-t-plagiarize-images-here-are-13-free-and-legal-ways-to-find-high-quality-photos-you-can-use-on-wemdicoin
 
 <a href="#Table_of_Contents_Plagiarism__Spam__and_Abuse">^</a>
 ## <span id="Where_do_I_report_a_post_or_comment_that_contains_plagiarism__spam__or_abuse">Where do I report a post or comment that contains plagiarism, spam, or abuse?</span>
@@ -951,7 +951,7 @@ feel free to shot us a email : contact@wemdicoin.com
 
 ## <span id="What_is_Reputation">What is Reputation?</span>
 
-Every user has a reputation score next to their name. The reputation score is one way Steemit measures the amount of value you have brought to the community. It is also a mechanism that is designed to help reduce abuse of the Steemit platform.
+Every user has a reputation score next to their name. The reputation score is one way WemdiCoin measures the amount of value you have brought to the community. It is also a mechanism that is designed to help reduce abuse of the WemdiCoin platform.
 
 Your reputation goes up when accounts vote on your content. Getting downvoted by someone with a higher reputation can push your reputation down and make your posts less visible.
 
@@ -965,12 +965,12 @@ Every new user starts off with a reputation score of 25.
 The reputation score is based off of a `log10` system, which means that a score of 40 is about 10x better than a score of 30.
 
 More information about the calculation of the reputation score can be found in this post from @digitalnotvir:
-https://steemit.com/steemit/@digitalnotvir/how-reputation-scores-are-calculated-the-details-explained-with-simple-math
+https://wemdicoin.com/wemdicoin/@digitalnotvir/how-reputation-scores-are-calculated-the-details-explained-with-simple-math
 
 <a href="#Table_of_Contents_Reputation">^</a>
 ## <span id="How_do_I_improve_my_reputation_score">How do I improve my reputation score?</span>
 
-Every time another user upvotes one of your posts or comments, it increases your reputation score. The more Steem Power that the voter has, the larger the effect is. The best way to earn upvotes is by adding value to the Steemit community.
+Every time another user upvotes one of your posts or comments, it increases your reputation score. The more Wemdi Power that the voter has, the larger the effect is. The best way to earn upvotes is by adding value to the WemdiCoin community.
 
 <a href="#Table_of_Contents_Reputation">^</a>
 ## <span id="What_causes_my_reputation_score_to_go_down">What causes my reputation score to go down?</span>
@@ -983,11 +983,11 @@ The only way for your reputation score to go down is to be downvoted by another 
 <a href="#Table_of_Contents_Reputation">^</a>
 ## <span id="Why_does_my_reputation_score_matter">Why does my reputation score matter?</span>
 
-A reputation score is one way Steemit measures the amount of value you have brought to the community. In real estate, they say there are three variables of the utmost importance: location, location, location. On Steemit, those things are: reputation, reputation, reputation. It’s not to say other variables aren’t important, but reputation will be an enormous factor in your level of success.
+A reputation score is one way WemdiCoin measures the amount of value you have brought to the community. In real estate, they say there are three variables of the utmost importance: location, location, location. On WemdiCoin, those things are: reputation, reputation, reputation. It’s not to say other variables aren’t important, but reputation will be an enormous factor in your level of success.
 
 Many Steemians glance at users’ reputation scores when deciding which articles to read because they know higher reputation scores means it is much more likely quality content. Furthermore, the higher your rep, the more effect your vote will have on the reputation of others.
 
-It is worth noting that if your reputation score goes below 0, Steemit will hide your posts and comments making it very difficult to gain monetary rewards and followers. This incentivizes online etiquette and respect for your fellow Steemians.
+It is worth noting that if your reputation score goes below 0, WemdiCoin will hide your posts and comments making it very difficult to gain monetary rewards and followers. This incentivizes online etiquette and respect for your fellow Steemians.
 
 <a href="#Table_of_Contents_Reputation">^</a>
 # Followers, Feeds, and Resteem
@@ -999,7 +999,7 @@ This is like reblogging or sharing posts on other platforms.  Once you resteem a
 <a href="#Table_of_Contents_Followers__Feeds_and_Resteem">^</a>
 ## <span id="Can_I_share_on_other_social_media">Can I share on other social media?</span>
 
-Yes you can use the share button to share on Facebook, Twitter or LinkedIn. You are welcome to post your Steemit links on other websites and social media sites.
+Yes you can use the share button to share on Facebook, Twitter or LinkedIn. You are welcome to post your WemdiCoin links on other websites and social media sites.
 
 <a href="#Table_of_Contents_Followers__Feeds_and_Resteem">^</a>
 # Blockchain
@@ -1009,41 +1009,41 @@ Yes you can use the share button to share on Facebook, Twitter or LinkedIn. You 
 A blockchain is a public ledger of all transactions ever executed. All of the transactions and data are stored in a distributed database. Each time the database is updated, all of updates are done together in a batch called a 'block'. Each time a new block is produced/added, it is appended on to all of the previous blocks - hence the name "blockchain".
 
 <a href="#Table_of_Contents_Blockchain">^</a>
-## <span id="What_is_the_Steem_blockchain">What is the Steem blockchain?</span>
+## <span id="What_is_the_Steem_blockchain">What is the Wemdi blockchain?</span>
 
-The Steem blockchain is the publicly accessible distributed database, which records all posts and votes, and distributes the rewards across the network. It is where all of the text content and voting data is stored, and it is where all of the reward calculations and payouts are performed.
+The Wemdi blockchain is the publicly accessible distributed database, which records all posts and votes, and distributes the rewards across the network. It is where all of the text content and voting data is stored, and it is where all of the reward calculations and payouts are performed.
 
 <a href="#Table_of_Contents_Blockchain">^</a>
-## <span id="How_do_Resource_Credits_work_on_the_Steem_blockchain">How do Resource Credits work on the Steem blockchain?</span>
+## <span id="How_do_Resource_Credits_work_on_the_Steem_blockchain">How do Resource Credits work on the Wemdi blockchain?</span>
 
-Since transacting on the Steem blockchain has zero fees, transaction rate-limiting is employed to safeguard the blockchain from spam attacks. Everything action that you take on the blockchain will consume a small amount of Resource Credits. This includes posting, commenting, voting, transferring tokens, etc. Viewing content does not consume Resource Credits.
+Since transacting on the Wemdi blockchain has zero fees, transaction rate-limiting is employed to safeguard the blockchain from spam attacks. Everything action that you take on the blockchain will consume a small amount of Resource Credits. This includes posting, commenting, voting, transferring tokens, etc. Viewing content does not consume Resource Credits.
 
-Every user has a limited amount of Resource Credits to use each week. The more transactions a user does, the less Resource Credits they will have left (until they recharge). Users with more Steem Power will have more Resource Credits.
+Every user has a limited amount of Resource Credits to use each week. The more transactions a user does, the less Resource Credits they will have left (until they recharge). Users with more Wemdi Power will have more Resource Credits.
 
 When the blockchain becomes busy (due to heavy use), the Resource Credit cost of transactions may become higher than during times when the blockchain is less busy.
 
 You can check how many Resource Credits you currently have at:
 https://steemdb.io/@youraccount
 
-If users do not have enough Resource Credits, they will be unable to transact with the blockchain until their Resource Credits recharge or they acquire additional Steem Power to increase their Resource Credit balance.
+If users do not have enough Resource Credits, they will be unable to transact with the blockchain until their Resource Credits recharge or they acquire additional Wemdi Power to increase their Resource Credit balance.
 
 If you get an error that you have exceeded your Resource Credit allowance, it is normally best to just wait and try again later. Usually if you wait and try again later, the transaction will go through.
 
-If you are unable to transact for extended periods of time, or you are frequently running into Resource Credit limits, then you will either need to reduce your usage to stay within your limit, or purchase more Steem Power for your account through a third-party exchange.
+If you are unable to transact for extended periods of time, or you are frequently running into Resource Credit limits, then you will either need to reduce your usage to stay within your limit, or purchase more Wemdi Power for your account through a third-party exchange.
 
 <a href="#Table_of_Contents_Blockchain">^</a>
-## <span id="What_is_the_difference_between_Steem_and_Steemit">What is the difference between Steem and Steemit?</span>
+## <span id="What_is_the_difference_between_Steem_and_WemdiCoin">What is the difference between Wemdi and WemdiCoin?</span>
 
-Steem is the name of the blockchain that stores all of the data and transactions, and processes all of the events that take place. STEEM is also a name for the system’s value token (currency).
+Wemdi is the name of the blockchain that stores all of the data and transactions, and processes all of the events that take place. WEMDI is also a name for the system’s value token (currency).
 
-Steemit is a front end web interface to interact with the blockchain, and view the blockchain data. Steemit, Inc. is also the name of the company that owns and operates the website steemit.com.
+WemdiCoin is a front end web interface to interact with the blockchain, and view the blockchain data. WemdiCoin, Inc. is also the name of the company that owns and operates the website wemdicoin.com.
 
 <a href="#Table_of_Contents_Blockchain">^</a>
-## <span id="How_is_Steem_different_from_Bitcoin">How is Steem different from Bitcoin?</span>
+## <span id="How_is_Steem_different_from_Bitcoin">How is Wemdi different from Bitcoin?</span>
 
-On a technical level, the two networks rely on the same model of a blockchain, but are built upon different technologies and codebase. Steem is based on a new state-of-the-art blockchain technology called Graphene, which uses "witnesses" instead of "miners" to produce blocks.
+On a technical level, the two networks rely on the same model of a blockchain, but are built upon different technologies and codebase. Wemdi is based on a new state-of-the-art blockchain technology called Graphene, which uses "witnesses" instead of "miners" to produce blocks.
 
-The "delegated proof of stake" model of using witnesses instead of miners allows for greater efficiency in block production. With BTC, 100% of the new coins that are created are allocated to block producers (miners). With the Steem blockchain, only 10% of the new coins are paid to block producers (witnesses). The other 90% of new STEEM coins are awarded to content producers, curators, and Steem Power holders.
+The "delegated proof of stake" model of using witnesses instead of miners allows for greater efficiency in block production. With BTC, 100% of the new coins that are created are allocated to block producers (miners). With the Wemdi blockchain, only 10% of the new coins are paid to block producers (witnesses). The other 90% of new WEMDI coins are awarded to content producers, curators, and Wemdi Power holders.
 
 <a href="#Table_of_Contents_Blockchain">^</a>
 ## <span id="What_is_the_difference_between_Proof_of_Work__Proof_of_Stake__and_Delegated_Proof_of_Stake">What is the difference between Proof of Work, Proof of Stake, and Delegated Proof of Stake?</span>
@@ -1052,12 +1052,12 @@ The "delegated proof of stake" model of using witnesses instead of miners allows
 
 **Proof of stake** - Requires ownership, or stake, in the cryptocurrency. The more tokens you own, the more block creation power you have. Benefits: eliminates the need for expensive mining rigs, runs on a tiny fraction of the power, and it requires block producers to have a stake in the network.
 
-**Delegated proof of stake** - Block-creating accounts, called witnesses, are collectively approved by Steem stakeholders. Instead of relying on proof of work to find blocks, the Steem network actively schedules these accounts to improve the time between blocks to 3 seconds.
+**Delegated proof of stake** - Block-creating accounts, called witnesses, are collectively approved by Wemdi stakeholders. Instead of relying on proof of work to find blocks, the Wemdi network actively schedules these accounts to improve the time between blocks to 3 seconds.
 
 <a href="#Table_of_Contents_Blockchain">^</a>
-## <span id="How_often_does_the_Steem_blockchain_produce_a_new_block">How often does the Steem blockchain produce a new block?</span>
+## <span id="How_often_does_the_Steem_blockchain_produce_a_new_block">How often does the Wemdi blockchain produce a new block?</span>
 
-The Steem blockchain schedules witnesses to produce a new block every 3 seconds. 21 witness nodes produce 21 blocks in each 63-second round.
+The Wemdi blockchain schedules witnesses to produce a new block every 3 seconds. 21 witness nodes produce 21 blocks in each 63-second round.
 
 <a href="#Table_of_Contents_Blockchain">^</a>
 ## <span id="Is_there_a_way_to_see_the_raw_data_that_is_stored_in_the_blockchain">Is there a way to see the raw data that is stored in the blockchain?</span>
@@ -1067,45 +1067,45 @@ Yes. The blockchain data can be viewed in different ways with third-party tools 
 <a href="#Table_of_Contents_Blockchain">^</a>
 ## <span id="Where_can_I_find_the_information_for_the_official_launch_of_the_blockchain">Where can I find the information for the official launch of the blockchain?</span>
 
-The original launch of Steem was on March 23, 2016, announced on <a href="https://bitcointalk.org/index.php?topic=1408726.0">Bitcointalk.org</a>. There was a bug found in the original code though, and a majority of the stakeholders agreed that it would be easier to fix via a re-launch than a hardfork. The blockchain was reset and officially re-launched on March 24, 2016, via <a href="https://bitcointalk.org/index.php?topic=1410943.0">Bitcointalk.org</a>.
+The original launch of Wemdi was on March 23, 2016, announced on <a href="https://bitcointalk.org/index.php?topic=1408726.0">Bitcointalk.org</a>. There was a bug found in the original code though, and a majority of the stakeholders agreed that it would be easier to fix via a re-launch than a hardfork. The blockchain was reset and officially re-launched on March 24, 2016, via <a href="https://bitcointalk.org/index.php?topic=1410943.0">Bitcointalk.org</a>.
 
 <a href="#Table_of_Contents_Blockchain">^</a>
-## <span id="Can_I_mine_STEEM">Can I mine STEEM?</span>
+## <span id="Can_I_mine_STEEM">Can I mine WEMDI?</span>
 
-No. Proof of work mining has been removed from Steem.
+No. Proof of work mining has been removed from Wemdi.
 
 <a href="#Table_of_Contents_Blockchain">^</a>
-# Steemit, Inc.
+# WemdiCoin, Inc.
 
-## <span id="Can_I_invest_in_Steemit">Can I invest in Steemit?</span>
+## <span id="Can_I_invest_in_WemdiCoin">Can I invest in WemdiCoin?</span>
 
-Steemit, Inc. is a privately held company and is not available for public investment.
+WemdiCoin, Inc. is a privately held company and is not available for public investment.
 
-Though not considered an investment, you can purchase STEEM tokens which can go up or down in value. You can power up these tokens into Steem Power, which grants more influence in the Steem platform.
+Though not considered an investment, you can purchase WEMDI tokens which can go up or down in value. You can power up these tokens into Wemdi Power, which grants more influence in the Wemdi platform.
 
-<a href="#Table_of_Contents_Steemit__Inc">^</a>
-## <span id="Am_I_allowed_to_use_the_Steem_and_Steemit_logos">Am I allowed to use the Steem and Steemit logos?</span>
+<a href="#Table_of_Contents_WemdiCoin__Inc">^</a>
+## <span id="Am_I_allowed_to_use_the_Steem_and_WemdiCoin_logos">Am I allowed to use the Wemdi and WemdiCoin logos?</span>
 
-The Steemit brand and logo are protected by intellectual property laws, including copyright and other proprietary rights of the United States and other countries. The purpose is to allow Steemit to protect the brand and logo in ways that extend user safety. One may not make unauthorized commercial use of, reproduce, prepare derivative works, distribute copies, perform, or publicly display the Steemit logo or brand, except as permitted by the doctrine of fair use, or as authorized in writing by us.
+The WemdiCoin brand and logo are protected by intellectual property laws, including copyright and other proprietary rights of the United States and other countries. The purpose is to allow WemdiCoin to protect the brand and logo in ways that extend user safety. One may not make unauthorized commercial use of, reproduce, prepare derivative works, distribute copies, perform, or publicly display the WemdiCoin logo or brand, except as permitted by the doctrine of fair use, or as authorized in writing by us.
 
-[Section 107 of the Copyright Act](http://www.copyright.gov/title17/92chap1.html#107) provides the statutory framework for determining whether something is a fair use and identifies certain types of uses—such as criticism, comment, news reporting, teaching, scholarship, and research—as examples of activities that may qualify as fair use. **Steemit considers artistic variations of the Steemit logo that are used for non-commercial purposes, and are not used to harm Steemit users (i.e. through attraction to phishing sites), an instance of fair use.**
+[Section 107 of the Copyright Act](http://www.copyright.gov/title17/92chap1.html#107) provides the statutory framework for determining whether something is a fair use and identifies certain types of uses—such as criticism, comment, news reporting, teaching, scholarship, and research—as examples of activities that may qualify as fair use. **WemdiCoin considers artistic variations of the WemdiCoin logo that are used for non-commercial purposes, and are not used to harm WemdiCoin users (i.e. through attraction to phishing sites), an instance of fair use.**
 
-The blue Steem logo with the three S-shaped squiggles is licensed under Creative Commons CC0, meaning you’re free to copy, modify, or distribute (even for commercial purposes) without needing to ask permission or give attribution.
+The blue Wemdi logo with the three S-shaped squiggles is licensed under Creative Commons CC0, meaning you’re free to copy, modify, or distribute (even for commercial purposes) without needing to ask permission or give attribution.
 
-<a href="#Table_of_Contents_Steemit__Inc">^</a>
-## <span id="Did_Steemit__pre_mine__tokens">Did Steemit "pre-mine" tokens?</span>
+<a href="#Table_of_Contents_WemdiCoin__Inc">^</a>
+## <span id="Did_WemdiCoin__pre_mine__tokens">Did WemdiCoin "pre-mine" tokens?</span>
 
-The STEEM tokens mined by Steemit, Inc. were not "pre-mined". All mining took place after the coin was officially and publicly announced on <a href="https://bitcointalk.org/index.php?topic=1410943.0">Bitcointalk.org</a>.
+The WEMDI tokens mined by WemdiCoin, Inc. were not "pre-mined". All mining took place after the coin was officially and publicly announced on <a href="https://bitcointalk.org/index.php?topic=1410943.0">Bitcointalk.org</a>.
 
-<a href="#Table_of_Contents_Steemit__Inc">^</a>
-## <span id="What_is_the_Steemit_Privacy_Policy">What is the Steemit Privacy Policy?</span>
+<a href="#Table_of_Contents_WemdiCoin__Inc">^</a>
+## <span id="What_is_the_WemdiCoin_Privacy_Policy">What is the WemdiCoin Privacy Policy?</span>
 
-https://steemit.com/privacy.html
+https://wemdicoin.com/privacy.html
 
-<a href="#Table_of_Contents_Steemit__Inc">^</a>
+<a href="#Table_of_Contents_WemdiCoin__Inc">^</a>
 # Security
 
-## <span id="How_can_I_keep_my_Steem_account_secure">How can I keep my Steem account secure?</span>
+## <span id="How_can_I_keep_my_Steem_account_secure">How can I keep my Wemdi account secure?</span>
 
 <b>Save your master password and keep it somewhere safe.</b>
 
@@ -1116,7 +1116,7 @@ Only log into your account using the key with the appropriate permissions for wh
 
 Again, <b>save your master password</b> and keep it safe! If logging in with your post key, make sure you don't overwrite or misplace your original master password.
 
-It is not recommended to share your password or keys with any third party site. Steemit Inc. is developing a login application that can be used on third party Steem front ends.
+It is not recommended to share your password or keys with any third party site. WemdiCoin Inc. is developing a login application that can be used on third party Wemdi front ends.
 
 <a href="#Table_of_Contents_Security">^</a>
 ## <span id="Why_should_I_be_careful_with_my_master_password">Why should I be careful with my master password?</span>
@@ -1131,9 +1131,9 @@ The password has to be long and random for maximum account security.
 <a href="#Table_of_Contents_Security">^</a>
 ## <span id="What_are_my_different_keys_for">What are my different keys for?</span>
 
-**Posting key** - The posting key allows accounts to post, comment, edit, vote, resteem, and follow or mute other accounts. Most users should be logging into Steemit every day with the posting key. You are more likely to have your password or key compromised the more you use it so a limited posting key exists to restrict the damage that a compromised account key would cause.
+**Posting key** - The posting key allows accounts to post, comment, edit, vote, resteem, and follow or mute other accounts. Most users should be logging into WemdiCoin every day with the posting key. You are more likely to have your password or key compromised the more you use it so a limited posting key exists to restrict the damage that a compromised account key would cause.
 
-**Active key** - The active key is meant for more sensitive tasks such as transferring funds, power up/down transactions, converting Steem Dollars, voting for witnesses, updating profile details and avatar, and placing a market order.
+**Active key** - The active key is meant for more sensitive tasks such as transferring funds, power up/down transactions, converting Wemdi Dollars, voting for witnesses, updating profile details and avatar, and placing a market order.
 
 **Memo key** - Currently the memo key is not used.
 
@@ -1147,23 +1147,23 @@ There is no way to recover your account if you lose your password or owner key! 
 It is strongly recommended that you store an offline copy of your password somewhere safe in case of a hard drive failure or other calamity. Consider digital offline storage, such as an external disk or flash drive, as well as printed paper. Use a safe deposit box for best redundancy.
 
 <a href="#Table_of_Contents_Security">^</a>
-## <span id="Are_my_STEEM_and_Steem_Dollar_tokens_insured_in_the_event_of_a_hack_or_if_someone_takes_over_my_account">Are my STEEM and Steem Dollar tokens insured in the event of a hack or if someone takes over my account?</span>
+## <span id="Are_my_STEEM_and_Steem_Dollar_tokens_insured_in_the_event_of_a_hack_or_if_someone_takes_over_my_account">Are my WEMDI and Wemdi Dollar tokens insured in the event of a hack or if someone takes over my account?</span>
 
 No, liquid tokens can not be taken back if stolen or sent to the wrong account.
 
-If your tokens are in Steem Power, it is impossible for a hacker to take out more than 1/4 per week. If your tokens are in savings, there is a three-day wait period for them to become transferable.
+If your tokens are in Wemdi Power, it is impossible for a hacker to take out more than 1/4 per week. If your tokens are in savings, there is a three-day wait period for them to become transferable.
 
 <a href="#Table_of_Contents_Security">^</a>
 ## <span id="What_should_I_do_if_I_discover_that_someone_hacked_my_account">What should I do if I discover that someone hacked my account?</span>
 
-If you made your account through Steemit and it is compromised, immediately visit the <a href="https://steemit.com/recover_account_step_1">Stolen Account Recovery</a> page. This link is also available in the main site menu. You will need to provide the email address that you used when you signed up, your account name, and a master password that was used in the last 30 days.
+If you made your account through WemdiCoin and it is compromised, immediately visit the <a href="https://wemdicoin.com/recover_account_step_1">Stolen Account Recovery</a> page. This link is also available in the main site menu. You will need to provide the email address that you used when you signed up, your account name, and a master password that was used in the last 30 days.
 
 <a href="#Table_of_Contents_Security">^</a>
 ## <span id="How_does_the_stolen_account_recovery_process_work">How does the stolen account recovery process work?</span>
 
 If your password has been changed without your consent, then the account designated as your recovery account can generate a new owner key for the account. The account recovery must be completed within 30 days of the password being changed, and you must supply a recent owner key that was valid within the last 30 days.
 
-Steemit Inc. owns the default recovery account (@steem) for all users who sign up using steemit.com. Steemit can only identify users by their original email, Facebook, or Reddit logins that were used to signup via steemit.com.
+WemdiCoin Inc. owns the default recovery account (@wemdi) for all users who sign up using wemdicoin.com. WemdiCoin can only identify users by their original email, Facebook, or Reddit logins that were used to signup via wemdicoin.com.
 
 If you don't have the master password or owner key that was valid the past 30 days, or are unable to prove that you are the original owner of the account, then your account will be unrecoverable.
 
@@ -1172,54 +1172,54 @@ The stolen account recovery process can only restore ownership of the account. I
 <a href="#Table_of_Contents_Security">^</a>
 ## <span id="How_do_I_report_a_security_vulnerability">How do I report a security vulnerability?</span>
 
-If you find a security issue please report the details to security@steemit.com.
+If you find a security issue please report the details to security@wemdicoin.com.
 
 <a href="#Table_of_Contents_Security">^</a>
 # Developers
 
-## <span id="Are_the_Steem_blockchain_and_Steemit_com_code_open_source">Are the Steem blockchain and steemit.com code open-source?</span>
+## <span id="Are_the_Steem_blockchain_and_WemdiCoin_com_code_open_source">Are the Wemdi blockchain and wemdicoin.com code open-source?</span>
 
-Yes. Both the Steem blockchain and steemit.com are open-source projects.
+Yes. Both the Wemdi blockchain and wemdicoin.com are open-source projects.
 
-Developers should however avoid the use of the term "Steemit" in their own products, and instead refer to the Steem Blockchain or Steem Platform. Steemit refers to steemit.com, which is owned by Steemit, Inc.
-
-<a href="#Table_of_Contents_Developers">^</a>
-## <span id="Is_there_a_Github_page_for_Steemit_com">Is there a Github page for steemit.com?</span>
-
-https://github.com/steemit/condenser
+Developers should however avoid the use of the term "WemdiCoin" in their own products, and instead refer to the Wemdi Blockchain or Wemdi Platform. WemdiCoin refers to wemdicoin.com, which is owned by WemdiCoin, Inc.
 
 <a href="#Table_of_Contents_Developers">^</a>
-## <span id="Is_there_a_Github_page_for_the_Steem_blockchain">Is there a Github page for the Steem blockchain?</span>
+## <span id="Is_there_a_Github_page_for_WemdiCoin_com">Is there a Github page for wemdicoin.com?</span>
 
-https://github.com/steemit/steem
+https://github.com/wemdicoin/condenser
 
 <a href="#Table_of_Contents_Developers">^</a>
-## <span id="What_is_available_for_developers_interested_in_Steem_and_Steemit">What is available for developers interested in Steem and Steemit?</span>
+## <span id="Is_there_a_Github_page_for_the_Steem_blockchain">Is there a Github page for the Wemdi blockchain?</span>
 
-Many software engineers are currently leveraging the open-source code to build their applications on Steem. There are more than sixty so far.
+https://github.com/wemdicoin/wemdi
 
-This post from the user @fabien has more information about the Steem API:
-https://steemit.com/steemjs/@fabien/steem-api-now-released
+<a href="#Table_of_Contents_Developers">^</a>
+## <span id="What_is_available_for_developers_interested_in_Steem_and_WemdiCoin">What is available for developers interested in Wemdi and WemdiCoin?</span>
 
-The [Steem Developer Portal](https://developers.steem.io/) also contains documents and resources for developing tools and applications for the Steem blockchain.
+Many software engineers are currently leveraging the open-source code to build their applications on Wemdi. There are more than sixty so far.
+
+This post from the user @fabien has more information about the Wemdi API:
+https://wemdicoin.com/steemjs/@fabien/wemdi-api-now-released
+
+The [Wemdi Developer Portal](https://developers.wemdicoin.com/) also contains documents and resources for developing tools and applications for the Wemdi blockchain.
 
 <a href="#Table_of_Contents_Developers">^</a>
 ## <span id="How_do_I_use_cli_wallet">How do I use cli_wallet?</span>
 
 Here is a guide from the user @pfunk explaining how to use the cli_wallet:
-https://steemit.com/steemhelp/@pfunk/a-learner-s-guide-to-using-steem-s-cliwallet-part-1
+https://wemdicoin.com/steemhelp/@pfunk/a-learner-s-guide-to-using-wemdi-s-cliwallet-part-1
 
 <a href="#Table_of_Contents_Developers">^</a>
 # Witnesses
 
-## <span id="What_are_Steem_witnesses">What are Steem witnesses?</span>
+## <span id="What_are_Steem_witnesses">What are Wemdi witnesses?</span>
 
-The Steem blockchain requires a set of people to create blocks and uses a consensus mechanism called delegated proof of stake, or DPOS. The community elects 'witnesses' to act as the network's block producers and governance body. There are 20 full-time witnesses, producing a block every 63-second round. A 21st position is shared by the backup witnesses, who are scheduled proportionally to the amount of stake-weighted community approval they have. Witnesses are compensated with Steem Power for each block they create.
+The Wemdi blockchain requires a set of people to create blocks and uses a consensus mechanism called delegated proof of stake, or DPOS. The community elects 'witnesses' to act as the network's block producers and governance body. There are 20 full-time witnesses, producing a block every 63-second round. A 21st position is shared by the backup witnesses, who are scheduled proportionally to the amount of stake-weighted community approval they have. Witnesses are compensated with Wemdi Power for each block they create.
 
 <a href="#Table_of_Contents_Witnesses">^</a>
 ## <span id="How_can_I_vote_for_witnesses">How can I vote for witnesses?</span>
 
-Visit https://steemit.com/~witnesses.
+Visit https://wemdicoin.com/~witnesses.
 
 <a href="#Table_of_Contents_Witnesses">^</a>
 ## <span id="How_many_witnesses_can_I_vote_for">How many witnesses can I vote for?</span>
@@ -1229,30 +1229,30 @@ Each account can vote for up to 30 witnesses.
 <a href="#Table_of_Contents_Witnesses">^</a>
 # Miscellaneous
 
-## <span id="What_third_party_tools_are_there_for_Steemit">What third-party tools are there for Steemit?</span>
+## <span id="What_third_party_tools_are_there_for_WemdiCoin">What third-party tools are there for WemdiCoin?</span>
 
 <a href="#Table_of_Contents_Miscellaneous">^</a>
-## <span id="Is_there_an_official_Steemit_Facebook_page">Is there an official Steemit Facebook page?</span>
+## <span id="Is_there_an_official_WemdiCoin_Facebook_page">Is there an official WemdiCoin Facebook page?</span>
 
 https://www.facebook.com/steemnetwork
 
 <a href="#Table_of_Contents_Miscellaneous">^</a>
-## <span id="Is_there_an_official_Steemit_Twitter_account">Is there an official Steemit Twitter account?</span>
+## <span id="Is_there_an_official_WemdiCoin_Twitter_account">Is there an official WemdiCoin Twitter account?</span>
 
-https://twitter.com/steemit
+https://twitter.com/wemdicoin
 
 <a href="#Table_of_Contents_Miscellaneous">^</a>
-## <span id="What_is_the_Steem_Whitepaper_and_what_is_its_purpose">What is the Steem Whitepaper and what is its purpose?</span>
+## <span id="What_is_the_Steem_Whitepaper_and_what_is_its_purpose">What is the Wemdi Whitepaper and what is its purpose?</span>
 
-The Steem Whitepaper was written to describe the mechanics of the token system that makes decentralized content incentives and distribution possible in a way that can improve web technologies across the board. It is also applicable to Steemit, the first website to plug into the Steem blockchain. Users who have read the Steem Whitepaper will better understand how their interactions with Steemit are interactions with Steem, the decentralized network.
+The Wemdi Whitepaper was written to describe the mechanics of the token system that makes decentralized content incentives and distribution possible in a way that can improve web technologies across the board. It is also applicable to WemdiCoin, the first website to plug into the Wemdi blockchain. Users who have read the Wemdi Whitepaper will better understand how their interactions with WemdiCoin are interactions with Wemdi, the decentralized network.
 
-https://steem.io/SteemWhitePaper.pdf
+https://wemdicoin.com/
 
 <a href="#Table_of_Contents_Miscellaneous">^</a>
 ## <span id="Where_can_I_ask_for_help_if_my_question_was_not_answered_here">Where can I ask for help if my question was not answered here?</span>
 
  1. ontact us at contact@wemdicoin.com    
- 2. You can also create a post on steemit.com with the tag #help, and someone in the community may be able to answer it.
+ 2. You can also create a post on wemdicoin.com with the tag #help, and someone in the community may be able to answer it.
 
 <a href="#Table_of_Contents_Miscellaneous">^</a>
 
@@ -1260,9 +1260,9 @@ https://steem.io/SteemWhitePaper.pdf
 
 ## <span id="Third_Party_References_and_User_Links">Third Party References and User Links</span>
 
- Binance, bitcoinfees, Bitcointalk, Bithumb, BitShares, Bittrex, blockchain.info, Changelly, Coinbase, DTube, GOBADA, HitBTC, Huobi, LocalBitcoinCash, Localbitcoins, Markdown Cheatsheet, Pexels, Pixabay, Poloniex, Postimage, Shapeshift.io, SteemCreate, SteemStats, The Steemit Shop, UpBit, and Vessel are third party applications/services, and are not owned or maintained by Steemit, Inc. Their listing here, as well as any other third party applications or websites that are listed, does not constitute and endorsement or recommendation on behalf of Steemit, Inc.
+ Binance, bitcoinfees, Bitcointalk, Bithumb, BitShares, Bittrex, blockchain.info, Changelly, Coinbase, DTube, GOBADA, HitBTC, Huobi, LocalBitcoinCash, Localbitcoins, Markdown Cheatsheet, Pexels, Pixabay, Poloniex, Postimage, Shapeshift.io, SteemCreate, SteemStats, The WemdiCoin Shop, UpBit, and Vessel are third party applications/services, and are not owned or maintained by WemdiCoin, Inc. Their listing here, as well as any other third party applications or websites that are listed, does not constitute and endorsement or recommendation on behalf of WemdiCoin, Inc.
 
-All links to user posts were created by our users and do not necessarily represent the views of Steemit, Inc. or its management. Their listing here does not constitute and endorsement or recommendation on behalf of Steemit, Inc.
+All links to user posts were created by our users and do not necessarily represent the views of WemdiCoin, Inc. or its management. Their listing here does not constitute and endorsement or recommendation on behalf of WemdiCoin, Inc.
 
 Please use the third party tools and content at your own risk.
 

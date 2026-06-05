@@ -272,8 +272,8 @@
             "Cannot increase reward of post within the last minute before payout",
         "only_one_APP_NAME_account_allowed_per_ip_address_every_10_minutes":
             "Only one WEMDI account allowed per IP address every 10 minutes",
-        "resteem_this_post": "Rewemdi This Post",
-        "reblog": "Rewemdi",
+        "resteem_this_post": "Reblog This Post",
+        "reblog": "Reblog",
         "write_your_story": "Write your story...",
         "remember_voting_and_posting_key": "Remember voting & posting key",
         "auto_login_question_mark": "Auto login?",
@@ -467,7 +467,7 @@
     },
     "recoveraccountstep1_jsx": {
         "recover_account_intro":
-            "From time to time, a WEMDIian's owner key may be compromised. Stolen Account Recovery gives the rightful account owner 30 days to recover their account from the moment the thief changed their owner key. Stolen Account Recovery can only be used on %(APP_URL)s if the account owner had previously listed '%(APP_NAME)s' as their account trustee and complied with %(APP_NAME)s's Terms of Service."
+            "From time to time, a Wemdian's owner key may be compromised. Stolen Account Recovery gives the rightful account owner 30 days to recover their account from the moment the thief changed their owner key. Stolen Account Recovery can only be used on %(APP_URL)s if the account owner had previously listed '%(APP_NAME)s' as their account trustee and complied with %(APP_NAME)s's Terms of Service."
     },
     "user_profile": {
         "unknown_account": "Unknown Account",
@@ -504,7 +504,7 @@
             "one": "1 post",
             "other": "%(count)s posts"
         },
-        "hide_resteems": "Hide Rewemdis",
+        "hide_resteems": "Hide Reblogs",
         "show_all": "Show All"
     },
     "post_jsx": {
@@ -637,8 +637,8 @@
             "Images were hidden due to low ratings."
     },
     "postsummary_jsx": {
-        "resteemed": "rewemdied",
-        "resteemed_by": "Rewemdied by",
+        "resteemed": "reblogged",
+        "resteemed_by": "Reblogged by",
         "reveal_it": "Reveal this post",
         "adjust_your": "adjust your",
         "display_preferences": "display preferences",
@@ -888,7 +888,7 @@
         "all": "All",
         "replies": "Replies",
         "follows": "Follows",
-        "resteems": "Rewemdis",
+        "resteems": "Reblogs",
         "upvotes": "Upvotes",
         "mentions": "Mentions"
     },

@@ -241,8 +241,8 @@
             "Nie można zwiększyć nagrody za post w ostatnich chwilach przed wypłatą",
         "only_one_APP_NAME_account_allowed_per_ip_address_every_10_minutes":
             "Dozwolone jest tylko jedno konto WEMDI dla danego adresu IP w ciągu 10 minut",
-        "resteem_this_post": "Rewemdiuj ten post",
-        "reblog": "Rewemdi",
+        "resteem_this_post": "Rebloguj ten post",
+        "reblog": "Reblog",
         "write_your_story": "Napisz swoją historię",
         "remember_voting_and_posting_key":
             "Zapamiętaj klucze do głosowania i tworzenia wpisów",
@@ -441,7 +441,7 @@
             "one": "1 wpis",
             "other": "%(count)s wpisów"
         },
-        "hide_resteems": "Ukryj rewemdiy",
+        "hide_resteems": "Ukryj reblogy",
         "show_all": "Show All"
     },
     "post_jsx": {
@@ -562,8 +562,8 @@
             "Obrazki zostały ukryte z powodu niskich ocen."
     },
     "postsummary_jsx": {
-        "resteemed": "Rewemdiowane",
-        "resteemed_by": "Rewemdiowane przez",
+        "resteemed": "Reblogowane",
+        "resteemed_by": "Reblogowane przez",
         "this_post_is": "Ten post jest",
         "you_can": "Możesz",
         "reveal_it": "pokaż to",

@@ -245,8 +245,8 @@
             "支払いの直前に投稿の報酬を増やすことはできません",
         "only_one_APP_NAME_account_allowed_per_ip_address_every_10_minutes":
             "10分毎に各IPアドレスにつき1つのWEMDIアカウントのみ許可されています",
-        "resteem_this_post": "この投稿をRewemdiする",
-        "reblog": "Rewemdi",
+        "resteem_this_post": "この投稿をReblogする",
+        "reblog": "Reblog",
         "write_your_story": "投稿内容を書いてください",
         "remember_voting_and_posting_key": "投稿キーを記憶する",
         "auto_login_question_mark": "自動ログインしますか？",
@@ -578,8 +578,8 @@
             "評価が低いため画像は非表示になりました。"
     },
     "postsummary_jsx": {
-        "resteemed": "Rewemdiしました",
-        "resteemed_by": "Rewemdied by",
+        "resteemed": "Reblogしました",
+        "resteemed_by": "Rebloged by",
         "this_post_is": "この投稿は",
         "you_can": "You can",
         "reveal_it": "この投稿を表示する、",

@@ -243,7 +243,7 @@
             "Payout 전 마지막 순간에 게시물에 대한 보상을 늘릴 수 없습니다.",
         "only_one_APP_NAME_account_allowed_per_ip_address_every_10_minutes":
             "매 10 분마다 IP 주소 당 단 하나의 WEMDI 계정만 허용됩니다.",
-        "resteem_this_post": "Rewemdi This Post",
+        "resteem_this_post": "Reblog This Post",
         "reblog": "리스팀",
         "write_your_story": "내용을 입력하세요",
         "remember_voting_and_posting_key": "Remember voting & posting key",

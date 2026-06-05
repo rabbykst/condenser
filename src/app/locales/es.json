@@ -453,7 +453,7 @@
             "one": "1 publicación",
             "other": "%(count)s posts"
         },
-        "hide_resteems": "Ocultar rewemdis",
+        "hide_resteems": "Ocultar reblogs",
         "show_all": "Show All"
     },
     "post_jsx": {
@@ -576,7 +576,7 @@
     },
     "postsummary_jsx": {
         "resteemed": "reewemdieado",
-        "resteemed_by": "Rewemdieado por",
+        "resteemed_by": "Reblogeado por",
         "reveal_it": "revelarlo",
         "adjust_your": "ajustar tu",
         "display_preferences": "Visualizar preferencias",

@@ -251,8 +251,8 @@
             "Les gains d'un article ne peuvent être accrus durant la dernière minute avant rétribution.",
         "only_one_APP_NAME_account_allowed_per_ip_address_every_10_minutes":
             "Un seul compte WEMDI est permis par adresse IP toutes les 10 minutes",
-        "resteem_this_post": "Rewemdier cet article",
-        "reblog": "Rewemdi",
+        "resteem_this_post": "Rebloger cet article",
+        "reblog": "Reblog",
         "write_your_story": "Ecris ton histoire",
         "remember_voting_and_posting_key":
             "Se souvenir de la clé de publication et de vote",
@@ -470,7 +470,7 @@
             "one": "1 article",
             "other": "%(count)s articles"
         },
-        "hide_resteems": "Masquer les rewemdis",
+        "hide_resteems": "Masquer les reblogs",
         "show_all": "Show All"
     },
     "post_jsx": {
@@ -591,8 +591,8 @@
             "Les images sont masqués en raison d'une faible évaluation."
     },
     "postsummary_jsx": {
-        "resteemed": "rewemdié",
-        "resteemed_by": "Rewemdié par",
+        "resteemed": "reblogé",
+        "resteemed_by": "Reblogé par",
         "reveal_it": "Révélez-le",
         "adjust_your": "Ajustez vos",
         "display_preferences": "préférences visuelles",

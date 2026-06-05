@@ -73,11 +73,11 @@ class About extends React.Component {
                                 wemdicoin.com by way of advertisements and
                                 programatically selling cryptocurrency assets
                                 that WemdiCoin holds. WemdiCoin, for instance,
-                                has held lots of STEEM since 2016. The company
+                                has held lots of WEMDI since 2016. The company
                                 could have sold all of it over the past several
                                 years, and instead continues to hold and only
                                 sell programmatically, because we value the
-                                potential of Steem. Advertising is also an
+                                potential of Wemdi. Advertising is also an
                                 important part of our business for aligning
                                 wemdicoin.com with all its participants, such as
                                 bloggers, content consumers, community builders
@@ -104,7 +104,7 @@ class About extends React.Component {
                                 to move carefully and not break things,
                                 especially when those things are near
                                 wemdicoin.com’s wallet functionality or when
-                                proposing Steem hardforking upgrades, rather
+                                proposing Wemdi hardforking upgrades, rather
                                 than move fast while introducing breaking
                                 changes.
                             </p>
@@ -178,7 +178,7 @@ class About extends React.Component {
                                         </li>
                                         <ul className="AboutMission__list">
                                             <li className="AboutMission__list-item">
-                                                Communication of Steem
+                                                Communication of Wemdi
                                                 developments
                                             </li>
                                             <li className="AboutMission__list-item">
@@ -190,7 +190,7 @@ class About extends React.Component {
                                                 developments
                                             </li>
                                             <li className="AboutMission__list-item">
-                                                Communication of Steem Dapps /
+                                                Communication of Wemdi Dapps /
                                                 Ecosystem developments
                                             </li>
                                         </ul>
@@ -206,11 +206,11 @@ class About extends React.Component {
                             </ul>
                             <p>
                                 What do our Mission, Vision and Values mean for
-                                our Steem development?
+                                our Wemdi development?
                             </p>
                             <ul className="AboutMission__list">
                                 <li className="AboutMission__list-item">
-                                    We strive to make Steem great for online
+                                    We strive to make Wemdi great for online
                                     communities and financial inclusion. This
                                     includes focusing on the following items:
                                 </li>
@@ -265,7 +265,7 @@ class About extends React.Component {
                                 us. We encourage you to contribute and seek
                                 opportunities by picking up anything we aren’t
                                 covering, particularly if it contributes to
-                                STEEM and cryptocurrency adoption.
+                                WEMDI and cryptocurrency adoption.
                             </p>
                         </div>
                         <div className="AboutMission__image-container">
@@ -288,7 +288,7 @@ class About extends React.Component {
                                 powers wemdicoin.com. The Company may own
                                 various digital assets, including, without
                                 limitation, quantities of cryptocurrencies such
-                                as STEEM. These assets are the sole property of
+                                as WEMDI. These assets are the sole property of
                                 the Company. Further, the Company’s mission,
                                 vision, goals, statements, actions, and core
                                 values do not constitute a contract, commitment,

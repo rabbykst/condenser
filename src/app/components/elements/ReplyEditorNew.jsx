@@ -1013,7 +1013,7 @@ export default formId =>
                     meta.links = rtags.links; // TODO: remove? save first?
                 else delete meta.links;
 
-                meta.app = 'steemit/0.2';
+                meta.app = 'wemdicoin/0.2';
                 if (isStory) {
                     meta.format = 'markdown';
                 }

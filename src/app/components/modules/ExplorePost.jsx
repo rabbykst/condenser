@@ -54,8 +54,8 @@ class ExplorePost extends Component {
         const title = this.props.title;
         const steemdb = 'https://steemdb.io' + link;
         // const busy = 'https://busy.org' + link;
-        const steemit = 'https://steemit.com' + link;
-        const steemitmd = '[' + title + '](https://steemit.com' + link + ')';
+        const steemit = 'https://wemdicoin.com' + link;
+        const steemitmd = '[' + title + '](https://wemdicoin.com' + link + ')';
         let text =
             this.state.copied == true
                 ? tt('explorepost_jsx.copied')

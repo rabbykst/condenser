@@ -244,8 +244,8 @@
             "Non è possibile aumentare le ricompense del post durante l'ultimo minuto prima del pagamento",
         "only_one_APP_NAME_account_allowed_per_ip_address_every_10_minutes":
             "è possibile utilizzare un solo WEMDI account per indirizzo IP ogni 10 minuti",
-        "resteem_this_post": "Fai il rewemdi di questo post",
-        "reblog": "Rewemdi",
+        "resteem_this_post": "Fai il reblog di questo post",
+        "reblog": "Reblog",
         "write_your_story": "Scrivi la tua storia",
         "remember_voting_and_posting_key":
             "Ricorda la chiave di voto e di pubblicazione",
@@ -459,7 +459,7 @@
             "one": "1 post",
             "other": "%(count)s post"
         },
-        "hide_resteems": "Nascondi rewemdi",
+        "hide_resteems": "Nascondi reblog",
         "show_all": "Show All"
     },
     "post_jsx": {
